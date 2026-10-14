@@ -1,0 +1,309 @@
+{
+  "repository": "https://github.com/EazyPhe/grand-master-slice",
+  "commit": "dd6a36766235d7aad398f956426d601b3cb30594",
+  "fixtureSource": {
+    "path": "tools/mane-slice-octoprint/frontend/fixture.jsx",
+    "sha256": "88383658587c53a60f8bf57a27d66d2cbe0dd96a3dc2f93e56fd0d48052b1d78"
+  },
+  "files": [
+    {
+      "path": "src/vendor/App.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/App.jsx",
+      "sourceSHA256": "73805e2b224c76e8997d93ad6c6eb058c96bdac156420ce33b4a3a0c2e3ae5ef",
+      "sha256": "6683f5e9e3b9d7ef63e9d6bf6e8badd3fd9f27045df35ede3689d5720cd59591",
+      "adapted": true
+    },
+    {
+      "path": "src/vendor/dashboard-document-layout.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/dashboard-document-layout.js",
+      "sourceSHA256": "68d0c7934d0d4abc47c8fc36ef986130104bbca6d51f62e257f1779475dfa226",
+      "sha256": "68d0c7934d0d4abc47c8fc36ef986130104bbca6d51f62e257f1779475dfa226",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/dashboard-preferences.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/dashboard-preferences.js",
+      "sourceSHA256": "26c84620d56582b75acf7c4b71de722115cb49b86a46111bc7cb410374692bad",
+      "sha256": "26c84620d56582b75acf7c4b71de722115cb49b86a46111bc7cb410374692bad",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/DashboardControls.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/DashboardControls.jsx",
+      "sourceSHA256": "b3b7007b0659b68f1ffcb68357fbf95df3bcf850f46488154c60d365e1ef61cb",
+      "sha256": "b3b7007b0659b68f1ffcb68357fbf95df3bcf850f46488154c60d365e1ef61cb",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/DashboardPreferences.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/DashboardPreferences.jsx",
+      "sourceSHA256": "0205cff0b77a48ae8c25da8bfb60ce6de973cdf023ae463fe3e6eb674b543b36",
+      "sha256": "0205cff0b77a48ae8c25da8bfb60ce6de973cdf023ae463fe3e6eb674b543b36",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/fan-graph.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/fan-graph.js",
+      "sourceSHA256": "74dfb90ee893dbff8e5b8af9315a2eee6d829c063b705fff2b24baa7fea906c2",
+      "sha256": "74dfb90ee893dbff8e5b8af9315a2eee6d829c063b705fff2b24baa7fea906c2",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/FanChart.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/FanChart.jsx",
+      "sourceSHA256": "fddbefd760e35050cac423e055d2d787045033a64fe0ac44b09181f60818993c",
+      "sha256": "fddbefd760e35050cac423e055d2d787045033a64fe0ac44b09181f60818993c",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/file-library.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/file-library.js",
+      "sourceSHA256": "032962a5c550898267989863c1b2da14a6df6e8244c34f06cd381165f2909615",
+      "sha256": "032962a5c550898267989863c1b2da14a6df6e8244c34f06cd381165f2909615",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/job-insights.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/job-insights.js",
+      "sourceSHA256": "9588381f1b565af15c49caa675ed4764ec47e332ca2a90ce223ca5d90f417f4a",
+      "sha256": "9588381f1b565af15c49caa675ed4764ec47e332ca2a90ce223ca5d90f417f4a",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/job-status-strip.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/job-status-strip.css",
+      "sourceSHA256": "2113402a5c01a305c42046a272d3ef6eeadbf98588f02c40ad3efc900024ae84",
+      "sha256": "2113402a5c01a305c42046a272d3ef6eeadbf98588f02c40ad3efc900024ae84",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/job-status-strip.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/job-status-strip.js",
+      "sourceSHA256": "b94edf3d7f1dfa86c39634091abbcc953fbc33b6cd493ad9dada1083830748d5",
+      "sha256": "b94edf3d7f1dfa86c39634091abbcc953fbc33b6cd493ad9dada1083830748d5",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/JobInsights.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/JobInsights.jsx",
+      "sourceSHA256": "46ecdff518d2fcdf9b88cd5a54d42da25a3942d473431a2ce790ac8601bbaeaa",
+      "sha256": "46ecdff518d2fcdf9b88cd5a54d42da25a3942d473431a2ce790ac8601bbaeaa",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/JobStatusStrip.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/JobStatusStrip.jsx",
+      "sourceSHA256": "18139bdce71faeeb70c02be13938518e32f3a2ed071178c029df8bebe648fcfa",
+      "sha256": "18139bdce71faeeb70c02be13938518e32f3a2ed071178c029df8bebe648fcfa",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/mobile-controls.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/mobile-controls.css",
+      "sourceSHA256": "b9bacecfbfa8561f844b3d7737329ae0a52c97bb793bb4cbd9af7facdd87df48",
+      "sha256": "b9bacecfbfa8561f844b3d7737329ae0a52c97bb793bb4cbd9af7facdd87df48",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/mobile-navigation.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/mobile-navigation.js",
+      "sourceSHA256": "4cf7766488f16553dbf0184d22ffe9586352dcb4a7385aa7604a929f8ece9650",
+      "sha256": "4cf7766488f16553dbf0184d22ffe9586352dcb4a7385aa7604a929f8ece9650",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/mobile-panels.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/mobile-panels.css",
+      "sourceSHA256": "70b6b8b25a5ff340a546f51a41a81118e556da48b9adaf8d418d5c8911fb6112",
+      "sha256": "70b6b8b25a5ff340a546f51a41a81118e556da48b9adaf8d418d5c8911fb6112",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/mobile-shell.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/mobile-shell.css",
+      "sourceSHA256": "b13b7ea55cfcc2cc0053f9d584400a8a3fcd2a43b058ab1368a754836d79fad1",
+      "sha256": "b13b7ea55cfcc2cc0053f9d584400a8a3fcd2a43b058ab1368a754836d79fad1",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/mobile-viewport.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/mobile-viewport.js",
+      "sourceSHA256": "17f4a20727511279e4529b87cef18a85526d737e99d17b86dd74d5208791b3d2",
+      "sha256": "17f4a20727511279e4529b87cef18a85526d737e99d17b86dd74d5208791b3d2",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/MobileNavigation.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/MobileNavigation.jsx",
+      "sourceSHA256": "2d927441a6f2eaed655c6f68ab667600132937154e610934d8732861489b1832",
+      "sha256": "2d927441a6f2eaed655c6f68ab667600132937154e610934d8732861489b1832",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/native-2d-controls.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/native-2d-controls.css",
+      "sourceSHA256": "634739cc8bc06bd7ad10af8f1292561a12ce9bcaf014740cb8bf6ad8d2095da5",
+      "sha256": "634739cc8bc06bd7ad10af8f1292561a12ce9bcaf014740cb8bf6ad8d2095da5",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/native-connection-panel.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/native-connection-panel.js",
+      "sourceSHA256": "b59bf62d74e5b65c8c32933fbaaa670abc77db56f7c8e4e8f82386cd4d8c90c0",
+      "sha256": "b59bf62d74e5b65c8c32933fbaaa670abc77db56f7c8e4e8f82386cd4d8c90c0",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/native-gcode-panel.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/native-gcode-panel.js",
+      "sourceSHA256": "7ef3397bbac598fa4df2b457a349228f7bd73e8ef8d7137ef3d095012bee1f9b",
+      "sha256": "7ef3397bbac598fa4df2b457a349228f7bd73e8ef8d7137ef3d095012bee1f9b",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/native-gcode-presentation.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/native-gcode-presentation.js",
+      "sourceSHA256": "d77e739635283ecd096388daa6d98c7bc4e5e3310514a8beb4e837abbe53212d",
+      "sha256": "d77e739635283ecd096388daa6d98c7bc4e5e3310514a8beb4e837abbe53212d",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/native-gcode-smoothing.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/native-gcode-smoothing.js",
+      "sourceSHA256": "e87314339779506b070a79415b03b096d0c5251b070a2ec9ea9499fa02b5c106",
+      "sha256": "e87314339779506b070a79415b03b096d0c5251b070a2ec9ea9499fa02b5c106",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/native-toolpath-source.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/native-toolpath-source.js",
+      "sourceSHA256": "37451b7bc19b7cf091c132214ebdeee922c14337d784903f615ba4987575c291",
+      "sha256": "37451b7bc19b7cf091c132214ebdeee922c14337d784903f615ba4987575c291",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/Native2DControls.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/Native2DControls.jsx",
+      "sourceSHA256": "cb1f1002713c3b15664cdadcf4aa9d928abe09c9b4ad9170d6f18d3219d052c3",
+      "sha256": "cb1f1002713c3b15664cdadcf4aa9d928abe09c9b4ad9170d6f18d3219d052c3",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/octoprint-adapter.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/octoprint-adapter.js",
+      "sourceSHA256": "8b9c3807eb23e27b64569db0cd5242de42d71981248d2a15186ee7ec9549df73",
+      "sha256": "21cf9ba7f75be51f80b3e47a572588eecaba33ac92dba269f626603206d1e5ea",
+      "adapted": true
+    },
+    {
+      "path": "src/vendor/preview-export.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/preview-export.js",
+      "sourceSHA256": "42d89cf582f1ba39de5447c1b5f99909d0c694275581b237554aa5f18f5a9f64",
+      "sha256": "42d89cf582f1ba39de5447c1b5f99909d0c694275581b237554aa5f18f5a9f64",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/preview-panel.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/preview-panel.css",
+      "sourceSHA256": "0ef902e98dd0aa473bc3f8482ad8e0d9e4260d57e7838a1f778dfec0f3fd3901",
+      "sha256": "0ef902e98dd0aa473bc3f8482ad8e0d9e4260d57e7838a1f778dfec0f3fd3901",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/preview-preferences.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/preview-preferences.js",
+      "sourceSHA256": "97cdbca4b3203053d7a738e0bd45da0ca3dd3c08bb3a40d88b9bec600014e175",
+      "sha256": "97cdbca4b3203053d7a738e0bd45da0ca3dd3c08bb3a40d88b9bec600014e175",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/preview-workspace.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/preview-workspace.css",
+      "sourceSHA256": "a506de52e9a21cfbdb2907379d85026ceac7f5087061e7bef14069ebf2dc6785",
+      "sha256": "a506de52e9a21cfbdb2907379d85026ceac7f5087061e7bef14069ebf2dc6785",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/PreviewPanel.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/PreviewPanel.jsx",
+      "sourceSHA256": "05f46c20d100cab8d90d383cbd45ee03d70bf1f6bb71a77839ccf256aaff5ad6",
+      "sha256": "8d8350ad1a7e50312b78b4e9a7b103d3639704d62a6b595f6112c4bdb222e676",
+      "adapted": true
+    },
+    {
+      "path": "src/vendor/PreviewWorkspaceControls.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/PreviewWorkspaceControls.jsx",
+      "sourceSHA256": "640e1a9c7de9303a5bf772963e180ee5c2d062b9124a19574cac09110d10c593",
+      "sha256": "640e1a9c7de9303a5bf772963e180ee5c2d062b9124a19574cac09110d10c593",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/status-summary.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/status-summary.js",
+      "sourceSHA256": "6bc4f9bc24c6f91c02d32b6a92a2574c2d8ae511ab9ffffcc9cb9fc1926cce41",
+      "sha256": "3641fe0d93426ebcb1bec2abb498f8ff4311f7934278d8fa5902b1b25d5c91a5",
+      "adapted": true
+    },
+    {
+      "path": "src/vendor/styles.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/styles.css",
+      "sourceSHA256": "8187dbe0c3eb6736364c995a115f45f351826efe2976b97e839db94eb128afc4",
+      "sha256": "8187dbe0c3eb6736364c995a115f45f351826efe2976b97e839db94eb128afc4",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/temperature-graph.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/temperature-graph.js",
+      "sourceSHA256": "45a732dce629b879acb3c5422c4b8b1971c766793de540f53e2165c2ac161298",
+      "sha256": "45a732dce629b879acb3c5422c4b8b1971c766793de540f53e2165c2ac161298",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/TemperatureChart.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/TemperatureChart.jsx",
+      "sourceSHA256": "47123ab3232116cb106059bb2ca77b2d4e4dcc5b85db4dc079065c6190fdd5c1",
+      "sha256": "47123ab3232116cb106059bb2ca77b2d4e4dcc5b85db4dc079065c6190fdd5c1",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/toolpath-geometry.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/toolpath-geometry.js",
+      "sourceSHA256": "14cc0095dd37a57937b3a8f252c41631f334619cc2d2c9b75fd381366d42701f",
+      "sha256": "14cc0095dd37a57937b3a8f252c41631f334619cc2d2c9b75fd381366d42701f",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/toolpath-renderer.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/toolpath-renderer.js",
+      "sourceSHA256": "dacc24102c4dfe535b2809570619c96abe0baa6555ad0484f256d206cc178959",
+      "sha256": "dacc24102c4dfe535b2809570619c96abe0baa6555ad0484f256d206cc178959",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/toolpath-scene.js",
+      "source": "tools/mane-slice-octoprint/frontend/src/toolpath-scene.js",
+      "sourceSHA256": "04884ebf2d3b308e255823b2ef7cd2c2a5d2a337463b03b3364715bc9628dd4d",
+      "sha256": "04884ebf2d3b308e255823b2ef7cd2c2a5d2a337463b03b3364715bc9628dd4d",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/toolpath3d.css",
+      "source": "tools/mane-slice-octoprint/frontend/src/toolpath3d.css",
+      "sourceSHA256": "03641bab2961066b2526d81cc775d97675b9b440dc273c5a242c1cce22429d72",
+      "sha256": "03641bab2961066b2526d81cc775d97675b9b440dc273c5a242c1cce22429d72",
+      "adapted": false
+    },
+    {
+      "path": "src/vendor/Toolpath3D.jsx",
+      "source": "tools/mane-slice-octoprint/frontend/src/Toolpath3D.jsx",
+      "sourceSHA256": "bfc2fdd2379a698caf9a52013385146f0ccaeb64c59d76d2d7de62f98d79346a",
+      "sha256": "af0901e2eb6ac578a18668e4cad04f4755df467287acadc741e308deee68802a",
+      "adapted": true
+    }
+  ],
+  "derivativeChanges": [
+    "Public-only status text and corresponding-source URL",
+    "Public simulation labels in preview disclosures",
+    "Generated source-shaped bridge and 2D canvas instead of OctoPrint transport/parser"
+  ]
+}

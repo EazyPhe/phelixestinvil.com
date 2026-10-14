@@ -1,0 +1,41 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Keep browser/keyboard scroll targets below sticky status and navigation. */
+#mane-slice-dashboard-root { scroll-padding-top: 56px; }
+#mane-slice-dashboard-root .shell { grid-template-rows: auto 1fr; }
+#mane-slice-dashboard-root .shell > .sidebar { grid-row: 1 / span 2; }
+#mane-slice-dashboard-root .shell > .dashboard { grid-column: 2; grid-row: 2; }
+#mane-slice-dashboard-root .job-status-strip { position: sticky; top: 0; z-index: 5; grid-column: 2; grid-row: 1; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 10px 24px; border-bottom: 1px solid #3a505d; background: #172730; box-shadow: 0 3px 8px #07131c40; color: #dce8ee; font-size: 12px; line-height: 1.35; }
+#mane-slice-dashboard-root .job-status-strip-job { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1 1 0; }
+#mane-slice-dashboard-root .job-status-strip-state { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; font-weight: 600; }
+#mane-slice-dashboard-root .job-status-strip-state i { width: 6px; height: 6px; border-radius: 50%; background: #81d894; }
+#mane-slice-dashboard-root .job-status-strip-file { min-width: 0; max-width: 330px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #b7cbd6; }
+#mane-slice-dashboard-root .job-status-strip-progress { margin-left: auto; flex-shrink: 0; color: #ffc34e; font-size: 13px; }
+#mane-slice-dashboard-root .job-status-strip-remaining { color: #c6d6df; flex-shrink: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+#mane-slice-dashboard-root .job-status-strip-readings { display: flex; align-items: center; flex-shrink: 0; gap: 14px; white-space: nowrap; font-size: 11px; color: #a6bdca; font-variant-numeric: tabular-nums; }
+#mane-slice-dashboard-root .job-status-strip-readings strong { color: #dce8ee; font-weight: 600; }
+#mane-slice-dashboard-root .job-status-strip-fan small { color: #a6bdca; font-size: 9px; }
+#mane-slice-dashboard-root .job-status-strip.muted .job-status-strip-state i { background: #8196a2; }
+#mane-slice-dashboard-root .job-status-strip.warning .job-status-strip-state i { background: #ffc34e; }
+#mane-slice-dashboard-root .job-status-strip.danger .job-status-strip-state i { background: #eb8d84; }
+@media (max-width: 1100px) {
+  #mane-slice-dashboard-root { scroll-padding-top: 80px; }
+  #mane-slice-dashboard-root .job-status-strip { flex-wrap: wrap; row-gap: 6px; padding-inline: 20px; }
+  #mane-slice-dashboard-root .job-status-strip-job { flex-basis: 100%; }
+  #mane-slice-dashboard-root .job-status-strip-readings { width: 100%; justify-content: flex-end; }
+}
+@media (max-width: 620px) {
+  #mane-slice-dashboard-root { scroll-padding-top: 124px; }
+  #mane-slice-dashboard-root .shell > .sidebar, #mane-slice-dashboard-root .shell > .dashboard { grid-column: auto; grid-row: auto; }
+  #mane-slice-dashboard-root .job-status-strip { top: 59px; display: block; padding: 8px 12px; font-size: 11px; }
+  #mane-slice-dashboard-root .job-status-strip-job { gap: 7px; min-height: 17px; }
+  #mane-slice-dashboard-root .job-status-strip-state { gap: 4px; }
+  #mane-slice-dashboard-root .job-status-strip-file { flex: 1 1 0; }
+  #mane-slice-dashboard-root .job-status-strip-progress { margin-left: 0; font-size: 12px; }
+  #mane-slice-dashboard-root .job-status-strip-readings { justify-content: space-between; gap: 8px; margin-top: 5px; font-size: 10px; }
+  #mane-slice-dashboard-root .job-status-strip-fan small { font-size: 8px; }
+}
+@media (max-width: 360px) {
+  #mane-slice-dashboard-root .job-status-strip { padding-inline: 8px; font-size: 10px; }
+  #mane-slice-dashboard-root .job-status-strip-job { gap: 5px; }
+  #mane-slice-dashboard-root .job-status-strip-readings { gap: 5px; font-size: 9px; }
+}

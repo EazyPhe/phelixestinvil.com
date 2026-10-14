@@ -1,0 +1,163 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Phone controls retain native actions, field bounds and saved display choices. */
+@media (max-width: 620px), (max-width: 950px) and (max-height: 500px) and (pointer: coarse) {
+  #mane-slice-dashboard-root input[type='number'],
+  #mane-slice-dashboard-root input[type='search'],
+  #mane-slice-dashboard-root select {
+    font-size: 16px;
+  }
+
+  #mane-slice-dashboard-root .job-heading { gap: 10px; }
+  #mane-slice-dashboard-root .job-heading > div { min-width: 0; flex: 1; }
+  #mane-slice-dashboard-root .job h1 { font-size: 24px; line-height: 1.2; letter-spacing: -.3px; }
+  #mane-slice-dashboard-root .job h2 {
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 1.45;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+  #mane-slice-dashboard-root .freshness { width: 75px; font-size: 10px; flex-shrink: 0; white-space: normal; }
+  #mane-slice-dashboard-root .status-summary { margin-top: 10px; padding: 10px 12px; }
+  #mane-slice-dashboard-root .status-summary p { font-size: 12px; line-height: 1.5; }
+  #mane-slice-dashboard-root .status-summary > button { min-height: 44px; font-size: 13px; }
+  #mane-slice-dashboard-root .status-thermals { flex-direction: row; gap: 5px 12px; }
+  #mane-slice-dashboard-root .status-thermals span { font-size: 11px; }
+  #mane-slice-dashboard-root .job-progress { gap: 10px; margin-top: 12px; }
+  #mane-slice-dashboard-root .job-progress > strong { font-size: 29px; }
+  #mane-slice-dashboard-root .job-progress > strong span { font-size: 23px; }
+  #mane-slice-dashboard-root .progress-track { height: 16px; }
+  #mane-slice-dashboard-root .job-times { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; padding: 12px 0; }
+  #mane-slice-dashboard-root .job-times > div,
+  #mane-slice-dashboard-root .job-times > .finish-estimate {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 9px 7px;
+    border: 1px solid #334a58;
+    border-radius: 7px;
+    background: #182831;
+    gap: 5px;
+  }
+  #mane-slice-dashboard-root .job-times span { font-size: 11px; line-height: 1.4; }
+  #mane-slice-dashboard-root .job-times strong { font-size: 20px; overflow-wrap: anywhere; }
+  #mane-slice-dashboard-root .job-times .finish-estimate strong { font-size: 20px; }
+  #mane-slice-dashboard-root .finish-estimate small { font-size: 10px; line-height: 1.4; }
+  #mane-slice-dashboard-root .job-review { gap: 7px; margin: 0 0 10px; }
+  #mane-slice-dashboard-root .job-review > span { font-size: 11px; }
+  #mane-slice-dashboard-root .job-review button { min-height: 44px; flex: 1; font-size: 12px; padding: 7px 8px; white-space: normal; }
+  #mane-slice-dashboard-root .job-actions { gap: 9px; }
+  #mane-slice-dashboard-root .job-actions button { min-height: 48px; font-size: 14px; padding-inline: 8px; }
+  #mane-slice-dashboard-root .state-message { font-size: 12px; }
+  #mane-slice-dashboard-root .connection-prompt button { min-height: 44px; font-size: 13px; white-space: normal; }
+
+  #mane-slice-dashboard-root .thermal-grid { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  #mane-slice-dashboard-root .thermal-control,
+  #mane-slice-dashboard-root .thermal-control + .thermal-control {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #344b58;
+    border-radius: 9px;
+    background: #192a33;
+  }
+  #mane-slice-dashboard-root .temperature-heading { gap: 10px; }
+  #mane-slice-dashboard-root .temperature-heading > svg { width: 25px; height: 25px; flex-shrink: 0; }
+  #mane-slice-dashboard-root .temperature-heading h3 { font-size: 16px; }
+  #mane-slice-dashboard-root .temperature-value { margin-top: 3px; font-size: 36px; }
+  #mane-slice-dashboard-root .temperature-value span { font-size: 28px; }
+  #mane-slice-dashboard-root .temperature-heading p { font-size: 12px; line-height: 1.5; }
+  #mane-slice-dashboard-root .temperature-chart,
+  #mane-slice-dashboard-root .fan-override .fan-chart { width: 100%; min-width: 0; margin: 14px 0 12px; }
+  #mane-slice-dashboard-root .temperature-chart-toolbar,
+  #mane-slice-dashboard-root .fan-chart-toolbar { align-items: flex-start; gap: 10px; }
+  #mane-slice-dashboard-root .temperature-chart-legend { width: 100%; gap: 6px 12px; font-size: 11px; line-height: 1.5; }
+  #mane-slice-dashboard-root .fan-chart-legend { font-size: 12px; line-height: 1.5; white-space: normal; }
+  #mane-slice-dashboard-root .temperature-range { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; width: 100%; margin-left: 0; }
+  #mane-slice-dashboard-root .temperature-range button { min-width: 44px; min-height: 44px; padding: 7px 4px; font-size: 13px; }
+  #mane-slice-dashboard-root .temperature-chart .chart,
+  #mane-slice-dashboard-root .fan-override .fan-chart .chart { height: 150px; margin: 10px 0 7px; }
+  #mane-slice-dashboard-root .app.compact .temperature-chart .chart,
+  #mane-slice-dashboard-root .app.compact .fan-override .fan-chart .chart { height: 130px; }
+  #mane-slice-dashboard-root .temperature-chart-coverage,
+  #mane-slice-dashboard-root .fan-chart-coverage,
+  #mane-slice-dashboard-root .fan-chart-source,
+  #mane-slice-dashboard-root .temperature-request-history { font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }
+  #mane-slice-dashboard-root .temperature-request-history summary { min-height: 44px; padding-block: 12px; }
+  #mane-slice-dashboard-root .chart-empty { padding-inline: 12px; font-size: 12px; line-height: 1.5; }
+  #mane-slice-dashboard-root .target-form { display: grid; grid-template-columns: minmax(0, 1fr) 44px 44px; gap: 7px 6px; align-items: center; width: 100%; }
+  #mane-slice-dashboard-root .target-form > label { grid-column: 1 / -1; margin: 0; font-size: 13px; line-height: 1.5; }
+  #mane-slice-dashboard-root .target-form .stepper,
+  #mane-slice-dashboard-root .override-form .stepper { display: grid; grid-template-columns: 44px minmax(48px, 1fr) 44px; gap: 4px; min-width: 144px; width: 100%; }
+  #mane-slice-dashboard-root .target-form .stepper button,
+  #mane-slice-dashboard-root .override-form .stepper button { min-width: 44px; width: 44px; min-height: 44px; padding: 0; }
+  #mane-slice-dashboard-root .target-form .stepper input,
+  #mane-slice-dashboard-root .override-form .stepper input { width: 100%; min-width: 0; height: 44px; padding: 3px 2px; font-size: 16px; }
+  #mane-slice-dashboard-root .target-form > button.small { width: 44px; min-width: 44px; min-height: 44px; padding: 6px 4px; font-size: 13px; }
+  #mane-slice-dashboard-root .draft-note { font-size: 11px; line-height: 1.5; margin-top: 9px; }
+
+  #mane-slice-dashboard-root .preheat-controls { gap: 10px; padding-block: 12px; }
+  #mane-slice-dashboard-root .preheat-choice { width: 100%; justify-content: space-between; gap: 10px; }
+  #mane-slice-dashboard-root .preheat-choice label { font-size: 13px; }
+  #mane-slice-dashboard-root .preheat-choice select { width: 110px; height: 44px; padding-inline: 10px; }
+  #mane-slice-dashboard-root .preheat-targets { width: 100%; font-size: 13px; }
+  #mane-slice-dashboard-root .preheat-controls > button { width: 100%; min-height: 44px; margin-left: 0; font-size: 14px; }
+  #mane-slice-dashboard-root .preheat-controls > p { font-size: 11px; line-height: 1.5; }
+  #mane-slice-dashboard-root .overrides { grid-template-columns: minmax(0, 1fr); gap: 18px; padding-top: 14px; }
+  #mane-slice-dashboard-root .override { display: flex; flex-direction: column; padding: 0; min-width: 0; }
+  #mane-slice-dashboard-root .override + .override { padding-top: 18px; padding-left: 0; border-left: 0; }
+  #mane-slice-dashboard-root .override-heading { gap: 10px; }
+  #mane-slice-dashboard-root .override-heading > svg { width: 27px; height: 27px; flex-shrink: 0; }
+  #mane-slice-dashboard-root .override-heading > div { min-width: 0; }
+  #mane-slice-dashboard-root .override h3 { font-size: 16px; white-space: normal; }
+  #mane-slice-dashboard-root .override-heading p { font-size: 11px; white-space: normal; line-height: 1.5; }
+  #mane-slice-dashboard-root .override-value { font-size: 32px; }
+  #mane-slice-dashboard-root .override-value span { font-size: 25px; }
+  #mane-slice-dashboard-root .override .range { width: 100%; height: 28px; margin: 12px 0; padding: 0; border-radius: 0; background: transparent; }
+  #mane-slice-dashboard-root .override .range::-webkit-slider-runnable-track { height: 6px; border-radius: 4px; background: #435968; }
+  #mane-slice-dashboard-root .override .range::-webkit-slider-thumb { width: 24px; height: 24px; margin-top: -9px; }
+  #mane-slice-dashboard-root .override .range::-moz-range-track { height: 6px; border-radius: 4px; background: #435968; }
+  #mane-slice-dashboard-root .override .range::-moz-range-thumb { width: 21px; height: 21px; }
+  #mane-slice-dashboard-root .override-form { display: grid; grid-template-columns: minmax(0, 1fr) 72px; gap: 8px; width: 100%; }
+  #mane-slice-dashboard-root .override-form > button.small { min-height: 44px; padding: 7px 8px; font-size: 13px; }
+  #mane-slice-dashboard-root .override-form > button.reset { grid-column: 1 / -1; width: 100%; }
+
+  #mane-slice-dashboard-root .motion .section-heading { gap: 8px; }
+  #mane-slice-dashboard-root .motion .section-heading > span { font-size: 12px; }
+  #mane-slice-dashboard-root .motion-grid { gap: 20px; }
+  #mane-slice-dashboard-root .motion-grid label { font-size: 13px; line-height: 1.5; white-space: normal; }
+  #mane-slice-dashboard-root .jog-heading { gap: 12px; }
+  #mane-slice-dashboard-root .jog-heading h3 { font-size: 16px; }
+  #mane-slice-dashboard-root .jog-heading > div > p { font-size: 12px; }
+  #mane-slice-dashboard-root .jog-step-group { width: 100%; margin-left: 0; gap: 10px; }
+  #mane-slice-dashboard-root .jog-step-group > div { width: auto; min-width: 0; flex: 1; }
+  #mane-slice-dashboard-root .motion-grid select,
+  #mane-slice-dashboard-root .custom-step input { width: 100%; height: 44px; font-size: 16px; padding: 7px 9px; }
+  #mane-slice-dashboard-root .jog-step-hint { font-size: 12px; line-height: 1.5; margin: 10px 0 14px; }
+  #mane-slice-dashboard-root .jog-layout { grid-template-columns: minmax(0, 1fr) 64px; gap: 12px; }
+  #mane-slice-dashboard-root .xy-jog { grid-template-rows: repeat(3, 64px); gap: 6px; }
+  #mane-slice-dashboard-root .z-jog { grid-template-rows: 64px 64px 64px; gap: 6px; }
+  #mane-slice-dashboard-root .motion-grid .direction-button { min-height: 64px; padding: 5px 2px; gap: 4px; }
+  #mane-slice-dashboard-root .direction-button > span { font-size: 12px; line-height: 1.4; white-space: normal; }
+  #mane-slice-dashboard-root .z-axis-label { font-size: 12px; }
+  #mane-slice-dashboard-root .xy-reference > small { font-size: 9px; letter-spacing: 0; }
+  #mane-slice-dashboard-root .direction-guide { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  #mane-slice-dashboard-root .direction-guide figcaption { font-size: 13px; }
+  #mane-slice-dashboard-root .direction-guide > svg { grid-column: 1; grid-row: auto; width: 100%; max-height: 155px; }
+  #mane-slice-dashboard-root .guide-selection,
+  #mane-slice-dashboard-root .guide-explanation { grid-column: 1; margin-top: 0; font-size: 12px; line-height: 1.5; }
+  #mane-slice-dashboard-root .guide-selection { min-height: 0; }
+  #mane-slice-dashboard-root .home-group > div { gap: 8px; }
+  #mane-slice-dashboard-root .motion-grid .home-group button,
+  #mane-slice-dashboard-root .motion-grid .extrusion button { min-height: 44px; padding: 7px 6px; font-size: 13px; white-space: normal; }
+  #mane-slice-dashboard-root .extrusion > div { display: grid; grid-template-columns: minmax(0, 1fr) 64px minmax(0, 1fr); gap: 8px; }
+  #mane-slice-dashboard-root .extrusion input { width: 64px; height: 44px; padding: 3px; font-size: 16px; }
+  #mane-slice-dashboard-root .motion-hint,
+  #mane-slice-dashboard-root .motion-status { font-size: 12px; line-height: 1.5; }
+}

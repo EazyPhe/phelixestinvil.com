@@ -1,0 +1,37 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+#mane-slice-dashboard-root .native-2d-controls{display:grid;gap:10px;min-width:0;margin:10px 0;color:#c4d2da;font-size:12px}
+#mane-slice-dashboard-root .native-2d-controls button{min-height:40px;padding:8px 11px;font-size:12px}
+#mane-slice-dashboard-root .native-2d-mode,#mane-slice-dashboard-root .native-2d-framing,#mane-slice-dashboard-root .native-2d-layer-controls,#mane-slice-dashboard-root .native-2d-presets{display:flex;gap:7px;flex-wrap:wrap;align-items:center;min-width:0}
+#mane-slice-dashboard-root .native-2d-mode strong{color:#e7edf0}
+#mane-slice-dashboard-root .native-2d-mode .text-button{margin-left:auto}
+#mane-slice-dashboard-root .native-2d-layer-controls input[type=range]{flex:1;min-width:90px;width:auto;accent-color:#50d4ee}
+#mane-slice-dashboard-root .native-2d-layer-controls label{display:flex;align-items:center;gap:6px;margin:0}
+#mane-slice-dashboard-root .native-2d-layer-controls input[type=number]{width:68px;min-width:0;height:40px;box-sizing:border-box;font-size:16px;padding:7px}
+#mane-slice-dashboard-root .native-2d-controls .selected{border-color:#50d4ee;color:#65d9ef;background:#1e3944}
+#mane-slice-dashboard-root .native-2d-legend{display:flex;flex-wrap:wrap;gap:7px 14px;font-size:11px;line-height:1.6;color:#aac0ca}
+#mane-slice-dashboard-root .native-2d-legend i{display:inline-block;width:14px;border-top:2px solid #efad56;margin-right:5px;vertical-align:middle}
+#mane-slice-dashboard-root .native-2d-legend i.travel{border-color:#728fa5}
+#mane-slice-dashboard-root .native-2d-legend i.retract{width:7px;height:7px;border:0;border-radius:50%;background:#f58e99}
+#mane-slice-dashboard-root .native-2d-legend i.restart{width:7px;height:7px;border:0;border-radius:50%;background:#b995e2}
+#mane-slice-dashboard-root .native-2d-legend i.neighbor{opacity:.3}
+#mane-slice-dashboard-root .native-2d-legend i.endpoint{width:7px;height:7px;border:0;border-radius:50%;background:#50d4ee}
+#mane-slice-dashboard-root .native-2d-notice{margin:0;color:#efc282;font-size:12px;line-height:1.5}
+#mane-slice-dashboard-root .gcode-preview-content .native-gcode-frame{max-height:none;overflow:visible;background:#101c24}
+#mane-slice-dashboard-root .gcode-preview-content .native-gcode-host{padding:0;color:#c4d2da;min-width:0}
+#mane-slice-dashboard-root .gcode-preview-content .native-gcode-host #canvas_container{width:100%;min-width:0;margin:0;padding:0}
+#mane-slice-dashboard-root .native-gcode-host #gcode_canvas{display:block;width:100%;max-width:100%;box-sizing:border-box}
+#mane-slice-dashboard-root .native-gcode-host canvas{display:block;max-width:100%;border-radius:6px}
+#mane-slice-dashboard-root .native-gcode-host #gcode h1,#mane-slice-dashboard-root .native-gcode-host #gcode p,#mane-slice-dashboard-root .native-gcode-host #gcode .checkbox{color:#c4d2da}
+#mane-slice-dashboard-root .native-gcode-host #gcode .row-fluid,#mane-slice-dashboard-root .native-gcode-host #gcode .progress{min-width:0}
+#mane-slice-dashboard-root .gcode-preview-content .native-gcode-host #gcode .layer-buttons{display:none}
+#mane-slice-dashboard-root .native-gcode-host #gcode_layer_slider,#mane-slice-dashboard-root .native-gcode-host #gcode_slider_layers,#mane-slice-dashboard-root .native-gcode-host #gcode_command_slider,#mane-slice-dashboard-root .native-gcode-host #gcode_slider_commands{display:none}
+#mane-slice-dashboard-root .native-gcode-host #gcode .row-fluid .span7,#mane-slice-dashboard-root .native-gcode-host #gcode .row-fluid .span5{display:none}
+#mane-slice-dashboard-root .native-gcode-host.native-advanced-visible #gcode .row-fluid .span7,#mane-slice-dashboard-root .native-gcode-host.native-advanced-visible #gcode .row-fluid .span5{display:block;padding:12px;box-sizing:border-box}
+#mane-slice-dashboard-root .native-2d-controls .native-2d-advanced-toggle{justify-self:start;padding-left:0}
+@media(max-width:620px){
+ #mane-slice-dashboard-root .native-2d-controls button{min-height:44px}
+ #mane-slice-dashboard-root .native-2d-framing,#mane-slice-dashboard-root .native-2d-presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #mane-slice-dashboard-root .native-2d-layer-controls label{margin-left:auto}
+ #mane-slice-dashboard-root .native-2d-layer-controls>button:last-child{flex:1}
+ #mane-slice-dashboard-root .native-2d-mode .text-button{margin-left:0}
+}

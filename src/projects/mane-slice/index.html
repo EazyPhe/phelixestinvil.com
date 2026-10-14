@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Mane Slice: Phelix Estinvil’s OctoPrint interface project, from operator priorities to a responsive dashboard, 2D and 3D print previews, and an interactive browser simulation.">
+    <meta name="theme-color" content="#172232">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Mane Slice — A clearer view of the print | Phelix Estinvil">
+    <meta property="og:description" content="A detailed look at an OctoPrint dashboard, touch-friendly print inspection, and an iterative design process grounded in source data and software verification.">
+    <meta property="og:url" content="https://phelixestinvil.com/projects/mane-slice/">
+    <meta property="og:image" content="https://phelixestinvil.com/assets/projects/mane-slice/dashboard-desktop.png">
+    <meta property="og:image:alt" content="Mane Slice dashboard showing a simulated print, layer preview, temperature charts, and printer controls.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://phelixestinvil.com/projects/mane-slice/">
+    <link rel="icon" type="image/png" href="../../assets/favicon.png">
+    <link rel="stylesheet" href="../../assets/styles.css?v=20260917-m5-guided">
+    <link rel="stylesheet" href="../../assets/mane-slice-case.css?v=20261014">
+    <title>Mane Slice — OctoPrint Interface Case Study | Phelix Estinvil</title>
+  </head>
+  <body class="ms-portfolio">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../../" aria-label="Phelix Estinvil home">Phelix Estinvil</a>
+        <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" data-menu-button>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h18M3 12h18M3 17.5h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+        </button>
+        <nav class="site-nav" aria-label="Primary navigation" data-navigation>
+          <a href="../../#overview">Overview</a>
+          <a href="../../#experience">Experience</a>
+          <a href="../" aria-current="page">Projects</a>
+          <a href="../#design-marketing">Design &amp; Marketing</a>
+          <a href="../../resume/">Résumé</a>
+          <a href="../../#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="shell">
+      <article class="ms-case" data-gallery aria-labelledby="case-title">
+        <header class="ms-hero">
+          <a class="text-link ms-back" href="../#mane-slice">← All projects</a>
+          <div class="ms-hero-grid">
+            <div>
+              <p class="section-kicker">Mane Slice / OctoPrint interface</p>
+              <h1 id="case-title">A clearer view<br>of the print.</h1>
+              <p class="ms-lead">A dashboard that brings the print, its readings, and the controls you need into one understandable workspace.</p>
+              <div class="button-row ms-actions">
+                <a class="button button-primary" href="../../demos/mane-slice/">Try the interactive simulator <span aria-hidden="true">↗</span></a>
+                <a class="text-link" href="../../demos/mane-slice/corresponding-source.zip" download>Download simulator source (.zip)</a>
+              </div>
+            </div>
+            <dl class="ms-project-facts">
+              <div><dt>Project</dt><dd>Independent interface development</dd></div>
+              <div><dt>My contribution</dt><dd>Operator priorities, design direction, iterative review</dd></div>
+              <div><dt>Implementation</dt><dd>AI-assisted · React · WebGL · OctoPrint</dd></div>
+              <div><dt>Featured iteration</dt><dd>October 11–14, 2026</dd></div>
+            </dl>
+          </div>
+        </header>
+
+        <figure class="ms-image ms-hero-image">
+          <a class="gallery-link" data-gallery-image href="../../assets/projects/mane-slice/dashboard-desktop.png" data-full-width="1440" data-full-height="1200" aria-label="Open larger Mane Slice desktop dashboard screenshot.">
+            <img src="../../assets/projects/mane-slice/dashboard-desktop.png" width="1440" height="1200" alt="Dark Mane Slice dashboard with print status, orange toolpath preview, nozzle and bed charts, and adjacent controls." fetchpriority="high" decoding="async">
+          </a>
+          <figcaption>The completed dashboard, shown with generated demonstration data. All “after” screenshots on this page use the browser simulator; no printer is connected.</figcaption>
+        </figure>
+
+        <nav class="ms-section-nav" aria-label="Case study sections">
+          <a href="#overview">The brief</a>
+          <a href="#before-after">Before &amp; after</a>
+          <a href="#features">The workspace</a>
+          <a href="#mobile">On a phone</a>
+          <a href="#process">The process</a>
+          <a href="#evidence">Verification</a>
+        </nav>
+
+        <section class="ms-section" id="overview" aria-labelledby="overview-title">
+          <div class="ms-section-label"><p class="section-kicker">01 / The brief</p><h2 id="overview-title">Make the next action clear.</h2></div>
+          <div class="ms-copy">
+            <p>OctoPrint connects a printer to a browser so an operator can manage jobs, temperatures, motion, and files. My goal was to make those capabilities easier to read at a glance on my Anycubic Kobra Plus, with the print itself at the center of the screen.</p>
+            <p>I defined the priorities: keep useful controls beside their readings, show commanded fan percentage, make jogging understandable, and bring essential job information into an expanded preview. The printer has no camera, so the interface focuses on reported status and the instructions that describe the model.</p>
+            <p>I reviewed the design concepts and clickable prototype, then directed successive changes through an AI-assisted workflow. Implementation and automated validation used Codex assistance. Testing the working interface exposed practical issues—small controls, awkward zoom, weak depth cues, and a phone layout that still inherited desktop behavior.</p>
+          </div>
+        </section>
+
+        <section class="ms-section ms-section-wide" id="before-after" aria-labelledby="comparison-title">
+          <div class="ms-section-heading"><p class="section-kicker">02 / Before &amp; after</p><h2 id="comparison-title">From a separate viewer to a working preview.</h2><p>The comparison shows the evolution of the 2D interface. The earlier image is a genuine development capture; the completed interface uses sample geometry at a different layer. Compare the layout and controls, rather than the printed shape.</p></div>
+          <div class="ms-comparison">
+            <figure class="ms-image">
+              <p class="ms-image-label"><span>Before</span> Earlier native 2D preview</p>
+              <a class="gallery-link" data-gallery-image href="../../assets/projects/mane-slice/before-2d.jpg" data-full-width="556" data-full-height="1004" aria-label="Open genuine earlier 2D preview screenshot.">
+                <img src="../../assets/projects/mane-slice/before-2d.jpg" width="556" height="1004" alt="Earlier preview workspace with a white native 2D canvas, separate layer controls, and nested scrolling." loading="lazy" decoding="async">
+              </a>
+              <figcaption>Earlier preview workspace, captured during development on October 14, 2026. This is not a full historical screenshot of Classic OctoPrint.</figcaption>
+            </figure>
+            <figure class="ms-image">
+              <p class="ms-image-label"><span>After</span> Integrated layer inspection</p>
+              <a class="gallery-link" data-gallery-image href="../../assets/projects/mane-slice/after-2d.png" data-full-width="556" data-full-height="1004" aria-label="Open completed 2D preview screenshot with demonstration data.">
+                <img src="../../assets/projects/mane-slice/after-2d.png" width="556" height="1004" alt="Completed dark 2D preview with compact job status, layer inspection controls, readable toolpaths, and essential actions." loading="lazy" decoding="async">
+              </a>
+              <figcaption>Completed interface with generated demonstration data. Dark styling, stable framing, and thin paths remain readable when zoomed in.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="ms-section ms-section-wide" id="features" aria-labelledby="features-title">
+          <div class="ms-section-heading"><p class="section-kicker">03 / The workspace</p><h2 id="features-title">The model and the controls, together.</h2></div>
+          <div class="ms-feature-grid">
+            <div><h3>A useful overview</h3><p>Job state, progress, remaining estimate, heater readings and targets, and commanded fan history share one dashboard. One-minute chart windows help inspect recent changes. Temperature adjustments sit beside their graphs; connection management has a visible entry point.</p></div>
+            <div><h3>Clear manual controls</h3><p>Directional arrows and an axis guide explain jogging. Preset steps include 100 mm, with a custom amount, Home + Center, and Center actions. Motion and extrusion retain the underlying permission and state checks.</p></div>
+            <div><h3>Detailed layer inspection</h3><p>The 2D view adds numeric layer selection, parsed Z height, Fit bed, Fit layer, zoom, and reset. Presets expose travel moves, retractions, or neighboring layers. Live following and manual inspection have an explicit Return to live action.</p></div>
+            <div><h3>An expanded workspace</h3><p>Essential job readings and native print actions stay available above the preview. A controls-and-charts drawer avoids repeated navigation. Display preferences are remembered, and PNG export adds file, layer, and progress context.</p></div>
+          </div>
+          <figure class="ms-image ms-wide-image">
+            <a class="gallery-link" data-gallery-image href="../../assets/projects/mane-slice/preview-multiview.png" data-full-width="1440" data-full-height="1400" aria-label="Open Mane Slice multiview preview screenshot with demonstration data.">
+              <img src="../../assets/projects/mane-slice/preview-multiview.png" width="1440" height="1400" alt="Expanded Mane Slice workspace showing several 3D viewing angles and a 2D layer preview for the same simulated toolpath." loading="lazy" decoding="async">
+            </a>
+            <figcaption>Multiview inspection with sample toolpaths: four 3D perspectives plus the 2D layer preview. Individual panes can enlarge.</figcaption>
+          </figure>
+          <div class="ms-detail-copy"><h3>More ways to understand the shape</h3><p>The 3D preview supports zoom up to 25×, pan and pinch gestures, focus on a selected strand, rectangle selection, and cutaways showing the last five or ten layers. Tool and commanded-feed colors use available source data. Optional linked layer inspection keeps 2D and 3D aligned. The views share one WebGL model and context; smooth drawing runs at up to 30 frames per second.</p></div>
+        </section>
+
+        <section class="ms-section ms-mobile-section" id="mobile" aria-labelledby="mobile-title">
+          <div class="ms-section-label"><p class="section-kicker">04 / On a phone</p><h2 id="mobile-title">Fix the viewport,<br>then the layout.</h2></div>
+          <div class="ms-mobile-content">
+            <div class="ms-copy"><p>Rearranging cards was only part of the phone fix. Classic OctoPrint’s fixed desktop width and viewport settings could still force the dashboard outside the screen. The update gives Mane Slice its own responsive viewport behavior while it is open, and restores the original settings when returning to Classic.</p><p>The expanded view places compact status and touch-sized actions above the canvas, with optional tools below it. Checks cover 320, 390, and 430 px portrait widths, landscape phones, tablets, and desktop. These are browser checks; physical-phone Safari testing remains separate.</p></div>
+            <figure class="ms-image ms-phone-image">
+              <a class="gallery-link" data-gallery-image href="../../assets/projects/mane-slice/dashboard-mobile.png" data-full-width="390" data-full-height="844" aria-label="Open phone-width Mane Slice dashboard screenshot with demonstration data.">
+                <img src="../../assets/projects/mane-slice/dashboard-mobile.png" width="390" height="844" alt="Mane Slice at phone width with stacked dashboard cards, readable status, and bottom navigation." loading="lazy" decoding="async">
+              </a>
+              <figcaption>390 px phone layout · generated demonstration data.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="ms-section" id="process" aria-labelledby="process-title">
+          <div class="ms-section-label"><p class="section-kicker">05 / The process</p><h2 id="process-title">Review, use,<br>refine.</h2></div>
+          <div class="ms-copy">
+            <ol class="ms-process-list">
+              <li><strong>Define the operator’s needs.</strong> Start with an understandable overview, then add controls where decisions happen.</li>
+              <li><strong>Review a clickable concept.</strong> Establish the Mane Slice name, visual direction, and dashboard arrangement before integration.</li>
+              <li><strong>Iterate on the real interface.</strong> Refine connection management, charts, motion controls, preview framing, and touch interaction through use and review.</li>
+              <li><strong>Verify each change.</strong> Exercise generated scenarios and the exact native renderer, then inspect the signed-in installation. Keep software evidence distinct from physical print results.</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="ms-section" id="evidence" aria-labelledby="evidence-title">
+          <div class="ms-section-label"><p class="section-kicker">06 / Verification</p><h2 id="evidence-title">Evidence behind<br>the interface.</h2></div>
+          <div class="ms-copy">
+            <p>The October 14 release records the following results. They verify software behavior and the inspected integration; they do not establish improved print quality or universal printer compatibility.</p>
+            <div class="ms-table-wrap" tabindex="0" role="region" aria-label="Release verification results">
+              <table class="ms-table"><caption>Recorded release checks</caption><thead><tr><th scope="col">Check</th><th scope="col">Passed</th><th scope="col">Scope</th></tr></thead><tbody>
+                <tr><th scope="row">Frontend tests</th><td>399</td><td>Interface state, rendering, preferences, and controls</td></tr>
+                <tr><th scope="row">Offline backend tests</th><td>18</td><td>Stubbed backend behavior</td></tr>
+                <tr><th scope="row">Browser checks</th><td>79</td><td>Responsive layouts, interaction, and native renderer</td></tr>
+                <tr><th scope="row">Mocked deployment checks</th><td>111</td><td>Installation checks using generated states</td></tr>
+              </tbody></table>
+            </div>
+            <p>The installed dashboard was inspected on OctoPrint 1.11.8 with a Kobra Plus. The final frontend update required no server restart or printer commands. Live integration keeps OctoPrint’s authentication, permission checks, native confirmations, and connection and G-code panels.</p>
+            <details class="ms-boundaries"><summary>What the preview and readings actually mean</summary><ul>
+              <li><strong>Print position:</strong> parsed toolpaths and reported progress estimate the displayed head position; it is not independently measured motion.</li>
+              <li><strong>Smoothness:</strong> up to 30 FPS describes drawing, not 30 Hz sensor updates.</li>
+              <li><strong>Fan:</strong> the chart shows commanded percentage. This printer does not provide measured fan RPM.</li>
+              <li><strong>Path colors:</strong> tool and commanded-feed information depend on the source. Slicer feature labels are unavailable where parsing discards them.</li>
+              <li><strong>Readings:</strong> unknown values and stale data remain visible as such. Demonstration temperatures are examples, not material recommendations.</li>
+            </ul></details>
+            <p class="ms-source-note">The additive dashboard preserves upstream integration and GNU AGPL v3 notices. <a href="https://github.com/EazyPhe/phelixestinvil.com/tree/main/tools/mane-slice-demo" target="_blank" rel="noopener noreferrer">Read the simulator implementation notes <span class="sr-only">(opens in a new tab)</span></a>.</p>
+          </div>
+        </section>
+
+        <section class="ms-demo-callout" aria-labelledby="demo-title">
+          <div><p class="section-kicker">Explore it yourself</p><h2 id="demo-title">An example print,<br>in your browser.</h2><p>Try the interface with generated toolpaths, readings, and simulated controls. The example has no printer connection. Broader slicer intelligence remains a separate development goal.</p></div>
+          <div class="ms-callout-actions"><a class="button button-primary" href="../../demos/mane-slice/">Launch the simulator <span aria-hidden="true">↗</span></a><a class="text-link" href="../#phelixslicer">Read about the wider Mane Slice project</a></div>
+        </section>
+      </article>
+    </main>
+
+    <footer class="contact-band" id="contact">
+      <div class="shell contact-inner">
+        <div><h2 class="contact-title">Let’s talk about the work.</h2><p class="contact-copy">Practical problem-solving across mechanical systems, electronics, and operator interfaces.</p></div>
+        <div class="contact-links"><a class="button button-primary" href="mailto:estinvilp3@gmail.com">Email Phelix</a><a class="button" href="../../resume/">Technical Résumé</a><a class="button" href="../">All Projects</a></div>
+      </div>
+      <div class="shell"><p class="footer-note">© 2026 Phelix Estinvil. Cape Cod, Massachusetts.</p></div>
+    </footer>
+    <script src="../../assets/site.js?v=20260917-remodeling1" defer></script>
+  </body>
+</html>

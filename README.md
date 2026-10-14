@@ -112,6 +112,54 @@ Before changing this demo, check keyboard and touch controls, mobile overflow,
 pause/reset, reduced motion, simulated command delivery across a link interruption,
 and Controller blackout. Verify the video plays and does not download on page load.
 
+## Mane Slice interface case study and simulator
+
+The Projects page links to `/projects/mane-slice/`, a detailed case study of the
+OctoPrint dashboard and preview work. It records operator priorities, owner-led
+design and review, Codex-assisted implementation, the phone viewport correction,
+and dated software validation. The broader slicer ideas remain a separate,
+unfinished effort. Existing `#phelixslicer` and `#grand-master-slice` links remain
+valid after the displayed project name changes to Mane Slice.
+
+Five selected screenshots live in `src/assets/projects/mane-slice/`. The genuine
+before image shows the earlier integrated 2D workspace; it is not a historical
+full Classic OctoPrint dashboard. The after images show the public demonstration
+with generated data, a different model/layer, and a persistent simulation label.
+Compare interface layout and controls rather than physical print results. The
+original live capture contains JPEG bytes and is correctly named `.jpg` here.
+Preserve private originals and capture mappings outside the source/public build.
+
+The case reuses the existing keyboard-operated photo viewer and direct-image
+fallback. Its additional styles are confined to `assets/mane-slice-case.css`.
+Homepage and Projects discovery links preserve the employer-focused site and
+existing project/resume content.
+
+The public example at `/demos/mane-slice/` uses a versioned copy of the production
+React dashboard and WebGL views with an in-memory, native-shaped bridge. Its
+40-layer sample gear, readings and commands are generated browser data. No
+OctoPrint server, printer, serial port, microphone, camera or file upload is
+connected. The connection-blocking CSP remains part of the demo contract. Targets
+are hypothetical examples, not printer operating recommendations. Source,
+GNU AGPL license and third-party notices are available in the local downloadable
+corresponding-source archive.
+
+Demo maintenance source, provenance and offline tests are in
+`tools/mane-slice-demo/`. Its README explains the optional rebuild using the
+existing M:-scoped frontend toolchain. The normal static site build copies the
+checked-in demo export and needs no React/Vite installation. Rebuild the export
+and source archive together after demo edits; never instantiate the production
+OctoPrint network entry point in this public example. The original slicer
+repository is private, so public case links use the self-contained demo source
+rather than inaccessible private URLs.
+
+Before release, run the existing website check/build and the demo tests. Review
+desktop, tablet, narrow portrait and landscape layouts, gallery arrows/Escape/
+focus return, no-JavaScript links, simulator scenarios/progress/freeze/reset,
+2D/3D/multiview, charts and keyboard/touch controls. Verify that requests are
+static local assets only, uploads remain disabled, and no identifiers or private
+files enter the public build. Publish the selected screenshots and captions only
+after the owner's consolidated content/privacy review.
+
 ## Publication status
 
 Published through GitHub Pages at https://phelixestinvil.com/ with HTTPS. The homepage and online résumé both link to the PDF download.

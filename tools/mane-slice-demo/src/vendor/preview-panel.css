@@ -1,0 +1,63 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later. Every rule is dashboard-scoped. */
+#mane-slice-dashboard-root .enhanced-preview { min-width: 0; }
+#mane-slice-dashboard-root .preview-scenes { margin-top:12px; }
+#mane-slice-dashboard-root .native-multiview-heading {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px;}
+#mane-slice-dashboard-root .native-multiview-heading h3 {font-size:12px;flex:1;margin:0;}
+#mane-slice-dashboard-root .native-multiview-heading button {padding:7px 10px;min-height:38px;font-size:11px;}
+#mane-slice-dashboard-root .preview-2d-enlarged .preview-scenes {grid-template-columns:minmax(0,1fr);}
+#mane-slice-dashboard-root .preview-2d-enlarged .preview-3d-pane {display:none;}
+#mane-slice-dashboard-root .native-preview-hidden { display: none; }
+#mane-slice-dashboard-root .gcode-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 230px; padding: 20px; gap: 12px; border: 1px solid #3c4c58; border-radius: 7px; background: #14232d; text-align: center; }
+#mane-slice-dashboard-root .gcode-empty h3 { font-size: 14px; }
+#mane-slice-dashboard-root .gcode-empty p { max-width: 300px; color: #a6b7c3; font-size: 11px; line-height: 1.5; }
+#mane-slice-dashboard-root .enhanced-preview .preview-heading { flex-wrap: wrap; }
+#mane-slice-dashboard-root .preview-expand { padding: 7px; margin-left: auto; }
+#mane-slice-dashboard-root .native-gcode-frame { max-height: none; overflow: hidden; min-width:0; border: 1px solid #3c4c58; border-radius: 7px; background: #11212b; }
+#mane-slice-dashboard-root .native-gcode-frame.unmounted { display: none; }
+#mane-slice-dashboard-root .native-gcode-host { color: #d2e2eb; padding: 10px;min-width:0; }
+#mane-slice-dashboard-root .native-gcode-host > #gcode { display: block; }
+#mane-slice-dashboard-root .native-gcode-host #canvas_container { width: 100%; max-width:100%; min-width:0; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .progress { width: 100%; min-width: 290px; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .row-fluid { min-width: 290px; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .row-fluid > [class*="span"] { float: none; width: auto; margin: 0; }
+#mane-slice-dashboard-root .native-gcode-host #gcode h1 { font-size: 14px; margin: 14px 0 7px; line-height: 1.3; color: #283941; }
+#mane-slice-dashboard-root .native-gcode-host #gcode p { font-size: 12px; line-height: 1.5; color: #283941; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .checkbox { font-size: 12px; color: #283941; line-height: 1.5; }
+#mane-slice-dashboard-root .native-gcode-host #gcode input[type="checkbox"] { min-width: 14px; width: 14px; height: 14px; margin: 2px 6px 0 0; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .layer-buttons { display: flex; flex-wrap: wrap; gap: 7px; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .layer-buttons button { min-width: 125px; width: auto; margin: 0; padding: 9px 12px; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .btn { background: #2b4552; border: 1px solid #3d5865; color: #fff; text-shadow: none; box-shadow: none; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .btn-block { display: block; width: 100%; margin-top: 7px; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .btn[disabled] { opacity: .45; }
+#mane-slice-dashboard-root .native-gcode-host #gcode .hide { display: none; }
+#mane-slice-dashboard-root .preview-playback { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
+#mane-slice-dashboard-root .preview-playback button { padding: 8px 9px; font-size: 11px; }
+#mane-slice-dashboard-root .preview-playback > span { margin-left: auto; color: #aac0cc; font-size: 11px; }
+#mane-slice-dashboard-root .preview-note { color: #93aab7; font-size: 11px; line-height: 1.5; margin-top: 10px; }
+#mane-slice-dashboard-root .preview-expansion-backdrop { position: fixed; inset: 0; background: rgba(3, 10, 14, .8); z-index: 1001; }
+#mane-slice-dashboard-root .preview-expanded { position: fixed; z-index: 1002; inset: 16px; width: auto; height: calc(100dvh - 32px); min-width: 0; max-height: none; overflow-y: auto; overscroll-behavior: contain; padding: 20px; border: 1px solid #536e7d; border-radius: 12px; background: #18262f; box-shadow: 0 16px 80px rgba(0,0,0,.5); }
+#mane-slice-dashboard-root .preview-expanded .preview-heading { position: sticky; top: -20px; z-index: 2; min-height: 35px; margin: -3px -1px 12px; padding: 6px 0; background: #18262f; }
+#mane-slice-dashboard-root .preview-expanded .native-gcode-frame { max-height: none; }
+#mane-slice-dashboard-root .camera-preview-frame { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 3; overflow: hidden; border: 1px solid #3c4c58; border-radius: 7px; background: #0e181e; }
+#mane-slice-dashboard-root .camera-preview-frame img { width: 100%; height: 100%; object-fit: contain; }
+#mane-slice-dashboard-root .camera-preview-overlay { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 20px; text-align: center; background: rgba(14,24,30,.96); }
+#mane-slice-dashboard-root .camera-preview-overlay strong { font-size: 14px; }
+#mane-slice-dashboard-root .camera-preview-overlay p { max-width: 280px; font-size: 12px; line-height: 1.5; color: #a6b7c3; }
+#mane-slice-dashboard-root .camera-preview-actions { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 10px; }
+#mane-slice-dashboard-root .camera-preview-actions > span { font-size: 11px; color: #a6b7c3; }
+#mane-slice-dashboard-root .camera-preview-actions button { padding: 7px 9px; font-size: 11px; }
+#mane-slice-dashboard-root .camera-source-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 12px; }
+#mane-slice-dashboard-root .camera-source-actions button { padding: 7px 9px; font-size: 11px; }
+#mane-slice-dashboard-root .camera-source-actions .selected { border-color: #2ec9e8; color: #3edaf5; }
+@media (max-width: 480px) {
+  #mane-slice-dashboard-root .preview-expanded { inset: 10px; padding: 12px; width: auto; height: calc(100dvh - 20px); }
+  #mane-slice-dashboard-root .preview-expanded .preview-heading { top: -12px; }
+  #mane-slice-dashboard-root .preview-playback > span { width: 100%; margin-left: 0; }
+}
+@media(max-width:620px),(max-width:950px) and (max-height:500px) and (pointer:coarse) {
+  #mane-slice-dashboard-root .preview-expanded {inset:0;width:auto;height:100dvh;max-width:100%;border-radius:0;padding:calc(10px + env(safe-area-inset-top,0px)) calc(10px + env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) calc(10px + env(safe-area-inset-left,0px));overflow-x:hidden;}
+  #mane-slice-dashboard-root .preview-expanded .preview-heading {top:calc(-10px - env(safe-area-inset-top,0px));padding-top:calc(8px + env(safe-area-inset-top,0px));padding-bottom:8px;min-height:44px;}
+  #mane-slice-dashboard-root .preview-heading .preview-expand {width:44px;height:44px;display:grid;place-items:center;}
+  #mane-slice-dashboard-root .preview-heading .tabs button {min-height:44px;min-width:44px;}
+  #mane-slice-dashboard-root .native-multiview-heading button {min-height:44px;}
+}

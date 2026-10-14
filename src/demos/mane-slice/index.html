@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Explore the Mane Slice OctoPrint dashboard using generated print data, interactive 2D and 3D previews, and local-only example controls.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
+  <meta name="theme-color" content="#101e26">
+  <link rel="canonical" href="https://phelixestinvil.com/demos/mane-slice/">
+  <link rel="icon" type="image/png" href="../../assets/favicon.png">
+  <title>Mane Slice interactive demo | Phelix Estinvil</title>
+  <script type="module" crossorigin src="./assets/index-DBaIK61W.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DQ71LgfW.css">
+</head>
+<body>
+  <header id="demo-toolbar" class="demo-toolbar" aria-label="Browser simulation controls">
+    <div class="demo-intro"><a href="../../projects/mane-slice/">← Case study</a><strong>Mane Slice interactive demo</strong><span>Generated sample data · No printer connection</span><a class="demo-source" href="./corresponding-source.zip">Source &amp; licenses</a></div>
+    <details id="demo-tools" class="demo-tools" open><summary>Demo controls &amp; guided tour</summary>
+    <div class="demo-control-row"><label for="demo-scenario">Scenario<select id="demo-scenario"><option value="printing">Printing</option><option value="paused">Paused</option><option value="idle">Idle</option><option value="disconnected">Disconnected</option><option value="error">Error</option></select></label><button id="demo-freeze" type="button" aria-pressed="false">Freeze demo</button><button id="demo-reset" type="button">Reset</button><label class="demo-progress-label" for="demo-progress">Job progress<input id="demo-progress" type="range" min="0" max="100" value="64" step="1"><output id="demo-progress-value" for="demo-progress">64%</output></label></div>
+    <details class="demo-guide"><summary>Try the guided tour <span id="demo-guide-name">1 of 4 · Read the status</span></summary><div class="demo-guide-inner"><div><p id="demo-guide-try"></p><p id="demo-guide-watch"></p></div><div class="demo-guide-buttons"><button id="demo-guide-back" type="button" disabled>Previous tip</button><button id="demo-guide-next" type="button">Next tip</button></div></div></details>
+    <p class="demo-scope">All targets and readings are hypothetical examples, not recommended printer settings. Playback is accelerated. <span id="demo-feedback" role="status" aria-live="polite">Explore the dashboard below.</span></p>
+    <a class="demo-mobile-source" href="./corresponding-source.zip">Source &amp; licenses</a>
+    </details>
+  </header>
+  <div id="mane-slice-dashboard-root" aria-label="Mane Slice example dashboard"></div>
+  <div id="fixture-classic" hidden></div>
+  <div id="fixture-native-dialog-host"></div>
+  <noscript><main class="demo-noscript"><h1>Mane Slice dashboard demonstration</h1><p>This example needs JavaScript. You can still <a href="../../projects/mane-slice/">read the detailed case study and view the before-and-after screenshots</a>.</p></main></noscript>
+</body>
+</html>
