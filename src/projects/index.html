@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore Phelix Estinvil’s remodeling and custom-build photographs, marine diagnostics, independent automotive repair, embedded systems, and design and marketing work.">
+    <meta name="description" content="Project photographs and current build notes from Phelix Estinvil: practical repair, ManeSlice, FormBench, G Code Studio, DJ show control, and DJPhelix.">
     <meta name="theme-color" content="#172232">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Technical &amp; Creative Projects | Phelix Estinvil">
@@ -16,6 +16,7 @@
     <link rel="icon" type="image/png" href="../assets/favicon.png">
     <link rel="stylesheet" href="../assets/styles.css?v=20260917-m5-guided">
     <link rel="stylesheet" href="../assets/mane-slice-case.css?v=20261014">
+    <link rel="stylesheet" href="../assets/project-notes.css?v=20261209">
     <title>Technical &amp; Creative Projects | Phelix Estinvil</title>
   </head>
   <body>
@@ -50,8 +51,12 @@
           <a class="text-link" href="#mane-slice">Mane Slice UI</a>
           <a class="text-link" href="#remodeling-custom-builds">Remodeling &amp; Custom Builds</a>
           <a class="text-link" href="#design-marketing">Design &amp; Marketing</a>
-          <a class="text-link" href="#other-projects">Further Projects</a>
+          <a class="text-link" href="#personal-projects">Personal Projects</a>
         </nav>
+        <aside class="project-update-note" aria-label="Latest personal project update">
+          <p><time datetime="2026-12-09">December 9, 2026</time><strong>New on the bench.</strong> FormBench and G Code Studio, a clearer direction for ManeSlice, and the latest DJPhelix work.</p>
+          <a class="text-link" href="#personal-projects">Read the latest build notes</a>
+        </aside>
       </header>
 
       <div class="shell">
@@ -194,7 +199,7 @@
             </div>
             <div class="case-details">
               <h4>The problem</h4>
-              <p>Bring audio-reactive lighting and immediate operator controls into a compact system for live-event use. The project connects my interest in electronics with the practical demands of operating sound and lighting.</p>
+              <p>Bring audio-reactive lighting and immediate operator controls into a compact system for my own DJ gigs. The project connects my interest in electronics with the practical demands of operating sound, lighting, and special effects.</p>
               <h4>How the devices work together</h4>
               <p>The design uses two small M5Stack CoreS3 touchscreens. The <strong>Brain</strong> handles incoming line-level audio and lighting settings. The <strong>Controller</strong> handles its microphone input and sends commands to the lights. They share settings and status over an ESP-NOW wireless connection. DMX is the protocol used to tell stage lights what to do.</p>
               <ul class="evidence-list">
@@ -203,7 +208,7 @@
                 <li><strong>Testing:</strong> A behavior simulator exercises interface and control scenarios before separate hardware checks.</li>
               </ul>
               <h4>Project status</h4>
-              <p>The repository contains firmware, interface code, simulator tests, and technical documentation. Development is ongoing. The demos below use the project's behavior simulator with synthetic audio and virtual DMX. Radio performance and physical lighting output require separate hardware testing.</p>
+              <p>The repository contains firmware, interface code, simulator tests, and technical documentation. Development is ongoing. The demos below use the project's behavior simulator with synthetic audio and virtual DMX. Radio performance and physical lighting output require separate hardware testing. <a class="text-link" href="#show-control">The December build note</a> covers the wider phone, firmware, and own-gig direction.</p>
               <p class="tools-line"><strong>Project technologies:</strong> M5Stack CoreS3, ESP32-S3, C++, PlatformIO, LVGL, ESP-NOW, DMX512, TypeScript.</p>
             </div>
             <div class="m5-demo-feature">
@@ -252,7 +257,7 @@
               <p>I defined the priorities, reviewed the prototype, and directed iterative design with AI-assisted implementation. The result brings job status, heater charts, commanded fan percentage, connection management, and manual controls together.</p>
               <h4>Print inspection on desktop and phone</h4>
               <p>Upgraded 2D and 3D previews add linked layer inspection, close zoom, pan and pinch gestures, cutaways, multiview, and annotated image export. The expanded workspace keeps essential readings and job actions close to the model.</p>
-              <p>The case study includes a genuine earlier 2D capture, completed-interface screenshots with generated demonstration data, the phone layout fix, and the recorded software checks. The simulator has no printer connection.</p>
+              <p>The case study includes a genuine earlier 2D capture, completed-interface screenshots with generated demonstration data, the phone layout fix, and the recorded software checks. The simulator has no printer connection. <a class="text-link" href="#phelixslicer">Read the December plan for the wider ManeSlice workspace.</a></p>
               <p class="tools-line"><strong>Project focus:</strong> Operator experience, visual inspection, responsive layouts, and evidence-led iteration. <strong>Development tools:</strong> React, JavaScript, WebGL, Python, and OctoPrint.</p>
             </div>
             <figure class="ms-project-preview">
@@ -547,62 +552,134 @@
               <h4>My contribution</h4>
               <p>I supply photo and video evidence of my gigs, offer creative direction, and contribute ideas for the copy. Those inputs help shape how DJ Phelix is presented and connect the promotion to the work I do at events.</p>
               <h4>Work shown</h4>
-              <p>The site brings together service descriptions, music selections, consistent visual branding, and contact options. It is a working example of presenting a small business online.</p>
+              <p>The site brings together service descriptions, music selections, consistent visual branding, and contact options. December updates add an Upcoming calendar that filters out finished listings and a separate archive of 13 past event listings. <a class="text-link" href="#djphelix-inbox">Read the latest website and inquiry-dashboard note.</a></p>
               <p class="tools-line"><strong>My focus:</strong> Gig photos and video, creative direction, copy ideas, service communication.</p>
               <a class="text-link" href="https://djphelix.com/" target="_blank" rel="noopener noreferrer">Explore DJ Phelix <span class="sr-only">(opens in a new tab)</span></a>
             </div>
           </article>
         </section>
 
-        <section class="portfolio-section" id="other-projects" aria-labelledby="other-projects-title">
-          <div class="section-heading">
-            <p class="section-kicker">04 / Further Projects</p>
-            <h2 class="section-title" id="other-projects-title">Continuing to learn and build.</h2>
-            <p class="section-intro">Additional areas of independent development, with their scope and stage kept explicit.</p>
+        <section class="portfolio-section personal-projects" id="other-projects" aria-labelledby="other-projects-title">
+          <div class="section-heading" id="personal-projects">
+            <p class="section-kicker">04 / Personal Projects</p>
+            <h2 class="section-title" id="other-projects-title">What’s on my bench.</h2>
+            <p class="section-intro">An ongoing scrapbook of the software, electronics, and workshop tools I’m building around my own equipment and DJ work. These notes follow the progress, the experiments, and the next useful thing to prove.</p>
+            <p class="build-edition">December notebook · Updated <time datetime="2026-12-09">December 9, 2026</time></p>
+            <nav class="project-nav build-index" aria-label="Personal project notes">
+              <a class="text-link" href="#djphelix-inbox">DJPhelix</a>
+              <a class="text-link" href="#phelixslicer">ManeSlice</a>
+              <a class="text-link" href="#formbench">FormBench</a>
+              <a class="text-link" href="#g-code-studio">G Code Studio</a>
+              <a class="text-link" href="#show-control">Show control</a>
+            </nav>
           </div>
 
-          <article class="case-study" id="smart-light-retrofit">
+          <article class="case-study build-note" id="djphelix-inbox" aria-labelledby="djphelix-inbox-title">
             <div>
-              <h3 class="case-title">ESP32 Smart-Light Retrofit</h3>
-              <p class="project-status">Development project</p>
+              <h3 class="case-title" id="djphelix-inbox-title">DJPhelix<br>From the gig to the inbox.</h3>
+              <p class="project-status">Website live · Dashboard candidate</p>
+              <p class="build-date"><time datetime="2026-12-09">December 9, 2026</time></p>
             </div>
             <div class="case-details">
-              <p>A retrofit project exploring how to extend rechargeable RGB uplight control while retaining existing power and LED hardware. The design focuses on ESP32 control, DMX integration, wired fallback, fixture profiles, and blackout behavior.</p>
-              <p class="tools-line"><strong>Project focus:</strong> ESP32-S3, ESP-NOW, DMX512, RS-485, embedded firmware, serviceability.</p>
+              <p>I want the business side of a gig to be easier to keep up with: show what’s coming up, preserve the event history, and give each new request a clear next step.</p>
+              <h4>Now on the public site</h4>
+              <p>The calendar now moves listings out of Upcoming after their Eastern end time. A separate Past Events page preserves <strong>13 event listings</strong> from September and October instead of losing them when dates pass.</p>
+              <h4>On the development bench</h4>
+              <p>A new private dashboard candidate brings event requests, details, notes, follow-up reminders, and reply review into one inbox. It is prepared for owner sign-in and calendar checks, but it has not launched. Automatic customer messaging is not live.</p>
+              <p class="build-next"><strong>Next:</strong> Complete the owner setup and check real request intake, calendar availability, and approved replies before putting the dashboard into daily use.</p>
+              <div class="build-links">
+                <a class="text-link" href="https://djphelix.com/events/" target="_blank" rel="noopener noreferrer">See the live calendar <span class="sr-only">(opens in a new tab)</span></a>
+                <a class="text-link" href="https://djphelix.com/events/past/" target="_blank" rel="noopener noreferrer">Browse the event archive <span class="sr-only">(opens in a new tab)</span></a>
+              </div>
             </div>
           </article>
 
-          <article class="case-study" id="phelixslicer" aria-labelledby="grand-master-slice">
+          <article class="case-study build-note" id="phelixslicer" aria-labelledby="grand-master-slice">
             <div>
-              <h3 class="case-title" id="grand-master-slice">Mane Slice</h3>
-              <p class="project-status">Independent software project | In development</p>
+              <h3 class="case-title" id="grand-master-slice">ManeSlice</h3>
+              <p class="project-status">In development · Integration planned</p>
+              <p class="build-date"><time datetime="2026-12-09">December 9, 2026</time></p>
               <p class="ms-project-summary">Formerly Grand Master Slice</p>
             </div>
             <div class="case-details">
-              <p>A 3D printer makes an object by building up thin layers of material. A <strong>slicer</strong> is the software that turns a digital 3D design into the instructions for those layers: where the printer moves, how much plastic it lays down, and how the job is prepared.</p>
-              <p>I am developing Mane Slice by adapting existing open-source software, with work on Flashforge Adventurer 3 Pro profiles and an OctoPrint dashboard used with an Anycubic Kobra Plus. The longer-term aim is to help people understand print preparation without having to work out every setting themselves.</p>
-              <p><a class="text-link" href="mane-slice/">Explore the implemented OctoPrint interface</a>, including before-and-after screenshots, mobile layout work, and a browser simulator.</p>
-              <h4>The long-term goal</h4>
-              <p>Instead of relying on one fixed set of settings for an entire object, the goal is to plan around the part’s shape, material, and intended use. A piece that needs to fit another part may need a different approach from a decorative object. Recommendations should explain what would change and why, while leaving the user in control.</p>
-              <h4>Planned improvements</h4>
-              <p><strong>Printing that suits the part:</strong> vary speed, heat, and cooling where appropriate, with the aim of improving quality and reducing failed prints.</p>
-              <p><strong>Smarter use of plastic:</strong> gradually adjust how much material fills the inside of a part, including near its top and bottom surfaces, rather than use the same amount everywhere.</p>
-              <p><strong>Cleaner starts:</strong> investigate ways to clear excess plastic from the nozzle before printing, with an optional cleanup before the second layer where appropriate.</p>
-              <p><strong>Easier filament changes:</strong> guide the user through pausing, replacing the plastic filament for a new color or spool, clearing leftover material, and resuming cleanly.</p>
-              <h4>Work completed and what comes next</h4>
-              <p>The groundwork includes Windows build tools, checks of printer settings, and automated tests that compare the instructions the software produces. Next comes explaining the existing settings and identifying which controls can support useful recommendations. Longer term, the aim is to learn from recorded print results rather than guess which settings work best.</p>
-              <p><strong>Current stage:</strong> The intelligent features above are planned, not finished or proven to improve physical prints. Printer-file compatibility and real-print validation remain ongoing work.</p>
-              <p class="tools-line"><strong>Project focus:</strong> Practical problem-solving, software testing, clearer controls, and less wasted time and material. <strong>Development tools:</strong> C++, Python, CMake, and Git.</p>
+              <p>ManeSlice is growing toward one workspace for taking a useful part from a design to a prepared print, then keeping track of the job. My first goal is a dependable workflow for CAD and 3D-printing work on the equipment I already have.</p>
+              <h4>Two workshops, one destination</h4>
+              <dl class="workshop-notes">
+                <div><dt>Prepare &amp; Slice</dt><dd><a href="#formbench">FormBench</a> is where I’m developing the design, plate preparation, and slicing workflow.</dd></div>
+                <div><dt>Manage &amp; Preview</dt><dd><a href="#g-code-studio">G Code Studio</a> is developing the detailed toolpath inspection that will sit alongside files and job management.</dd></div>
+              </dl>
+              <p>Both are separate prototypes today. I’ll bring their mature pieces into ManeSlice in stages, preserving the original design, the exact sliced file, and the notes that belong to it.</p>
+              <h4>A local system with room to grow</h4>
+              <p>The planned modules are <strong>Dashboard</strong>, <strong>Server</strong>, <strong>Rendering &amp; Slicing Engine</strong>, and <strong>Edge Worker / Printer</strong>. The software is intended to run on one computer; the boundaries let me develop the pieces in parallel and distribute them later if useful. OctoPrint, printer test simulators, and edge workers belong to that execution side.</p>
+              <p>Recent work has focused on the operator interface and bringing the host, worker, and build sources into a clear baseline. The public interface case study and simulator remain snapshots of the earlier dashboard work.</p>
+              <p class="build-next"><strong>Next:</strong> Produce a build that matches its source, then carry one useful part through preparation, inspection, and an attended print on my current equipment. The combined workshops and physical workflow are still to be qualified.</p>
+              <div class="build-links">
+                <a class="text-link" href="mane-slice/">Read the interface case study</a>
+                <a class="text-link" href="../demos/mane-slice/">Try the earlier browser simulator</a>
+              </div>
             </div>
           </article>
 
-          <article class="case-study" id="server-systems">
+          <article class="case-study build-note" id="formbench" aria-labelledby="formbench-title">
             <div>
-              <h3 class="case-title">Computer &amp; Server Systems</h3>
-              <p class="project-status">Planned deployment</p>
+              <h3 class="case-title" id="formbench-title">FormBench</h3>
+              <p class="project-status">New local prototype · Prepare &amp; Slice</p>
+              <p class="build-date"><time datetime="2026-12-09">December 9, 2026</time></p>
             </div>
             <div class="case-details">
-              <p>A plan to repurpose workstation hardware for storage, development, and compute workloads. The proposed approach uses Ubuntu Server, SSH administration, organized storage, and staged service checks. This is a planning project.</p>
+              <p>This is the hands-on design side of the workshop: work on a part, arrange it on a plate, make a named export, and keep the resulting slice connected to the work that produced it.</p>
+              <h4>Recent progress</h4>
+              <p>The prototype brings local CAD, annotations, plate placement, local slicing, saved jobs, and layer review together. The latest work adds persistent project setup and recovery, so returning to a project can include its layout and linked work.</p>
+              <p class="build-next"><strong>Next:</strong> Complete one useful part and prove that its design, exports, slice, and review notes survive a backup and isolated restore. That recoverable workflow is the foundation for ManeSlice’s Prepare &amp; Slice workshop.</p>
+              <p class="build-caption">Still developing separately while the workflow matures. A successful software slice does not establish the fit or strength of a printed part.</p>
+            </div>
+          </article>
+
+          <article class="case-study build-note" id="g-code-studio" aria-labelledby="g-code-studio-title">
+            <div>
+              <h3 class="case-title" id="g-code-studio-title">G Code Studio</h3>
+              <p class="project-status">New local prototype · Manage &amp; Preview</p>
+              <p class="build-date"><time datetime="2026-12-09">December 9, 2026</time></p>
+            </div>
+            <div class="case-details">
+              <p>G-code is the instruction file a printer follows. I’m building a way to look closely at that file before using it: see the path, find the command behind a movement, and return to the layer that needs attention.</p>
+              <h4>Recent progress</h4>
+              <p>The local viewer now includes 3D toolpaths, layer and command navigation, playback, folder browsing, review markers, and expanded views. It inspects files without connecting to a printer.</p>
+              <p class="build-next"><strong>Next:</strong> Check interpretation and large-file responsiveness against files from my own printers, make unsupported commands clear, and bring the qualified viewer into ManeSlice’s Manage &amp; Preview workshop.</p>
+              <p class="build-caption">This is toolpath inspection. Playback is not a physical print test or a verified print-time prediction.</p>
+            </div>
+          </article>
+
+          <article class="case-study build-note" id="show-control" aria-labelledby="show-control-title">
+            <div>
+              <h3 class="case-title" id="show-control-title">Show control<br>Built for my gigs.</h3>
+              <p class="project-status">Owner-use rig · In development</p>
+              <p class="build-date"><time datetime="2026-12-09">December 9, 2026</time></p>
+            </div>
+            <div class="case-details">
+              <p>I want one dependable way to manage the lighting and special effects at my gigs, with controls I can understand quickly while I’m also DJing.</p>
+              <h4>Recent progress</h4>
+              <p>The work now spans M5Stack firmware and simulators, an Android command-center prototype for preparing shows and viewing device status, and a shared message contract. The guided public demo linked below shows the software behavior with simulated audio and lights.</p>
+              <h4 id="smart-light-retrofit">ESP32 smart-light retrofit</h4>
+              <p>The related uplight project is still at the fixture-study stage: documenting the existing light and its controls before deciding how a retrofit should work. It is not a finished wireless lighting product.</p>
+              <p class="build-next"><strong>Next:</strong> Reconcile the firmware and phone builds, then rehearse a small set of useful cues with my actual rig, including blackout, lost connection, and a manual fallback. Each real output needs its own check.</p>
+              <p class="build-caption">Reliable use at my own gigs comes first. Offering the system to other people is an option to consider later, if it reaches that standard.</p>
+              <div class="build-links">
+                <a class="text-link" href="../demos/m5stack/">Try the guided lighting simulator</a>
+                <a class="text-link" href="#m5-walkthrough">Watch the narrated walkthrough</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-study build-note" id="server-systems" aria-labelledby="server-systems-title">
+            <div>
+              <h3 class="case-title" id="server-systems-title">Computer &amp; Server Systems</h3>
+              <p class="project-status">Planning project</p>
+              <p class="build-date">Current direction · <time datetime="2026-12-09">December 9, 2026</time></p>
+            </div>
+            <div class="case-details">
+              <p>A plan to repurpose workstation hardware for storage, development, and compute workloads. Organized storage, useful backups, and repeatable startup come before expanding the setup.</p>
+              <p class="build-next"><strong>Next:</strong> Pick the current machine and the first service it should support. ManeSlice’s modular design can begin on one computer; additional machines are a later choice.</p>
               <p class="tools-line"><strong>Planned technologies:</strong> Ubuntu Server, Linux, SSH, networking, storage, GPU compute.</p>
             </div>
           </article>

@@ -7,6 +7,7 @@ Source for Phelix Estinvil's professional résumé and technical portfolio.
 - Employer-focused overview for technician roles across Cape Cod, the South Shore, and Boston
 - Career story, professional experience, and technical capabilities
 - Technical portfolio with real project imagery and a secondary design and marketing section
+- Dated Personal Projects build notes for current software, workshop, and DJ work
 - Web résumé and matching, selectable-text two-page PDF
 - Responsive navigation and accessible focus states
 - Dependency-free static build
@@ -117,8 +118,10 @@ and Controller blackout. Verify the video plays and does not download on page lo
 The Projects page links to `/projects/mane-slice/`, a detailed case study of the
 OctoPrint dashboard and preview work. It records operator priorities, owner-led
 design and review, Codex-assisted implementation, the phone viewport correction,
-and dated software validation. The broader slicer ideas remain a separate,
-unfinished effort. Existing `#phelixslicer` and `#grand-master-slice` links remain
+and dated software validation. It remains a snapshot of that earlier interface.
+The Personal Projects notebook records the developing ManeSlice workshop direction;
+the integrated preparation, inspection, and physical workflow is still unfinished.
+Existing `#phelixslicer` and `#grand-master-slice` links remain
 valid after the displayed project name changes to Mane Slice.
 
 Five selected screenshots live in `src/assets/projects/mane-slice/`. The genuine
@@ -159,6 +162,38 @@ focus return, no-JavaScript links, simulator scenarios/progress/freeze/reset,
 static local assets only, uploads remain disabled, and no identifiers or private
 files enter the public build. Publish the selected screenshots and captions only
 after the owner's consolidated content/privacy review.
+
+## Personal Projects notebook
+
+The dated notes at `/projects/#personal-projects` record what Phelix is developing,
+what changed, and the next useful outcome to prove. The homepage and project intro
+link to this notebook while retaining the employer-focused overview and the
+featured Floating Bed Builds photographs/video. Existing `#other-projects`,
+`#phelixslicer`, `#grand-master-slice`, and `#smart-light-retrofit` anchors still work.
+Notebook styles are scoped in `src/assets/project-notes.css`.
+
+The December 9, 2026 edition reflects the owner's current direction:
+
+- FormBench and G Code Studio develop separately until mature capabilities become
+  ManeSlice's Prepare & Slice and Manage & Preview workshops.
+- ManeSlice's Dashboard, Server, Rendering & Slicing Engine, and Edge Worker / Printer
+  are modular development boundaries. The intended software setup can begin on one
+  computer; distribution is optional later.
+- Show control serves the owner's lighting and special effects at gigs first.
+  Its public demonstrations remain simulations, with hardware qualification separate.
+- DJPhelix's public calendar and 13-listing archive are live. The private inquiry
+  dashboard is a candidate, and customer-message automation is not live.
+
+Update the note date only when its content is reviewed. Keep project goals distinct
+from implemented behavior and demonstrated physical results. Link to existing public
+case studies, demos, and live pages; do not publish private repository links, customer
+records, account details, or unreviewed media. New screenshots must identify the build
+and whether their data or device output is simulated. Preserve the verified galleries
+and their captions rather than using unrelated imagery to illustrate new prototypes.
+
+After edits, run `npm run check` and `npm run build`, check the notebook anchors and
+navigation at desktop and narrow phone widths, and confirm the résumé and existing
+gallery/demo entry points remain intact.
 
 ## Publication status
 
