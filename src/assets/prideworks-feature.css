@@ -16,3 +16,8 @@
   .hero .hero-prideworks {display:block;border-block:1px solid #c3d4ce;padding-block:.9rem}
   .hero-prideworks .pw-thumbnail {display:none}
 }
+
+@media (min-width: 20rem) and (max-width: 38rem) {
+  .hero .hero-rail .button-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .hero .hero-rail .button-row .button { padding-inline: .45rem; text-align: center; overflow-wrap: anywhere; }
+}
