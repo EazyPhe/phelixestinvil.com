@@ -57,6 +57,7 @@
           <a href="#tools">The rebrand</a>
           <a href="#fit">Compare the covers</a>
           <a href="#preview">The preview test</a>
+          <a href="#simulation">The simulated print</a>
           <a href="#next">What’s next</a>
         </nav>
 
@@ -137,12 +138,20 @@
             </div>
           </section>
 
+          <section class="pw-chapter" id="simulation" aria-labelledby="pw-simulation">
+            <div class="pw-copy">
+              <p class="section-kicker">Phase 4 · <time datetime="2026-12-23">December 23, 2026</time></p>
+              <h2 id="pw-simulation">What if the printer never replies?</h2>
+              <p>I sent a duct cover job to a simulated printer and deliberately dropped its reply. The simulator had already started the job. PrideWorks marked the result as unknown and waited for a fresh status check. When the check came back, it showed the job was running. PrideWorks never sent a second start command.</p>
+              <p>All 35 simulations passed. Five jobs started once, and the other 30 stayed stopped as intended. No commands went to a physical printer.</p>
+            </div>
+          </section>
+
           <section class="pw-chapter" id="next" aria-labelledby="pw-next">
             <div class="pw-copy">
-              <p class="section-kicker">Phases 4 and 5 · Ahead</p>
+              <p class="section-kicker">Phase 5 · Ahead</p>
               <h2 id="pw-next">The part still has to fit.</h2>
-              <p>Before I connect this workflow to a printer, I want to simulate a failed connection. If the printer accepts a job and the reply gets lost, the software needs to find out what happened before it tries anything else. A missing reply should never start a second print.</p>
-              <p>Then comes a supervised print on my Kobra Plus. I’ll measure the opening, check whether the cover seats flat and see if it stays on the duct. I want to be able to open the project on another computer and work backward from that result to the exact file, settings and drawing.</p>
+              <p>Once I’ve checked the printer setup, I’ll run a supervised print on my Kobra Plus. I’ll measure the opening, check whether the cover seats flat and see if it stays on the duct. I want to be able to open the project on another computer and work backward from that result to the exact file, settings and drawing.</p>
               <p><strong>Which cover fits better?</strong> I don’t know yet. That’s the next answer I want to put in this notebook.</p>
             </div>
           </section>
