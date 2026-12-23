@@ -44,8 +44,8 @@ review references and must not be linked from the site. The two floating-bed alb
 one project entry; do not infer a shared chronology from their album order.
 
 Website derivatives belong in `src/assets/projects/remodeling/<project>/`.
-Floating Bed Builds leads the Projects page as the featured project, before
-the grouped project sections, and has the first project navigation link.
+Floating Bed Builds remains the featured project before the grouped project
+sections. The PrideWorks journal leads the navigation, followed by Floating Bed Builds.
 The entry includes the reviewed 1 minute 41 second
 construction video and its poster. This edit is intentionally silent, with
 interview footage and all original audio removed. Its native player preserves
@@ -119,10 +119,9 @@ The Projects page links to `/projects/mane-slice/`, a detailed case study of the
 OctoPrint dashboard and preview work. It records operator priorities, owner-led
 design and review, Codex-assisted implementation, the phone viewport correction,
 and dated software validation. It remains a snapshot of that earlier interface.
-The Personal Projects notebook records the developing ManeSlice workshop direction;
-the integrated preparation, inspection, and physical workflow is still unfinished.
-Existing `#phelixslicer` and `#grand-master-slice` links remain
-valid after the displayed project name changes to Mane Slice.
+The dashboard led to Canopy, the project workspace in PrideWorks. Retain the
+original Mane Slice name for the historical interface, captures, and simulator.
+Existing `#phelixslicer` and `#grand-master-slice` links lead to the Canopy note.
 
 Five selected screenshots live in `src/assets/projects/mane-slice/`. The genuine
 before image shows the earlier integrated 2D workspace; it is not a historical
@@ -166,19 +165,30 @@ after the owner's consolidated content/privacy review.
 ## Personal Projects notebook
 
 The dated notes at `/projects/#personal-projects` record what Phelix is developing,
-what changed, and the next useful outcome to prove. The homepage and project intro
-link to this notebook while retaining the employer-focused overview and the
-featured Floating Bed Builds photographs/video. Existing `#other-projects`,
+what changed, and the next useful outcome to prove. The homepage and Projects
+navigation link to the notebook while retaining the employer-focused overview
+and the featured Floating Bed Builds photographs/video. Existing `#other-projects`,
 `#phelixslicer`, `#grand-master-slice`, and `#smart-light-retrofit` anchors still work.
 Notebook styles are scoped in `src/assets/project-notes.css`.
 
-The December 9, 2026 edition reflects the owner's current direction:
+### PrideWorks journal
 
-- FormBench and G Code Studio develop separately until mature capabilities become
-  ManeSlice's Prepare & Slice and Manage & Preview workshops.
-- ManeSlice's Dashboard, Server, Rendering & Slicing Engine, and Edge Worker / Printer
-  are modular development boundaries. The intended software setup can begin on one
-  computer; distribution is optional later.
+[Could I make the same part twice?](https://phelixestinvil.com/projects/prideworks/)
+is the December 23, 2026 entry in the build journal. Its source is
+`src/projects/prideworks/index.html`. Keep the homepage, the Projects update,
+the notebook, and the earlier OctoPrint case linked to the journal. Preserve
+`#tools`, `#fit`, `#preview`, and `#next` when adding dated updates.
+
+PrideWorks is the 3D printing suite by Clever Cat Company. Canopy (formerly
+ManeSlice) manages the project history. Claw (FormBench) handles design and
+slicing. Prowl (G-Code Studio) inspects the printer instructions. The duct cover
+trial recovered both designs and their separate instructions from backup.
+The 2D preview passed its software checks. The physical fit trial is pending.
+Keep illustrations clearly identified and add measured outcomes only after
+the corresponding print and fit tests.
+
+### Other December 9, 2026 notes
+
 - Show control serves the owner's lighting and special effects at gigs first.
   Its public demonstrations remain simulations, with hardware qualification separate.
 - DJPhelix's public calendar and 13-listing archive are live. The private inquiry

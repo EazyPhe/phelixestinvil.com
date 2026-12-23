@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Project photographs and current build notes from Phelix Estinvil: practical repair, ManeSlice, FormBench, G Code Studio, DJ show control, and DJPhelix.">
+    <meta name="description" content="Explore Phelix Estinvil’s repair work, custom builds, PrideWorks 3D printing journal, DJ show control, and personal projects.">
     <meta name="theme-color" content="#172232">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Technical &amp; Creative Projects | Phelix Estinvil">
@@ -45,6 +45,7 @@
         <h1>Technical work.<br>Creative thinking.</h1>
         <p>From diagnosing mechanical and electrical faults to developing lighting controls and presenting a business online. A closer look at the work behind my experience.</p>
         <nav class="project-nav" aria-label="Project sections">
+          <a class="text-link" href="prideworks/">PrideWorks Journal</a>
           <a class="text-link" href="#floating-beds">Floating Bed Builds</a>
           <a class="text-link" href="#technical-work">Technical Work</a>
           <a class="text-link" href="#dj-smart-hub">M5Stack Demos</a>
@@ -54,8 +55,8 @@
           <a class="text-link" href="#personal-projects">Personal Projects</a>
         </nav>
         <aside class="project-update-note" aria-label="Latest personal project update">
-          <p><time datetime="2026-12-09">December 9, 2026</time><strong>New on the bench.</strong> FormBench and G Code Studio, a clearer direction for ManeSlice, and the latest DJPhelix work.</p>
-          <a class="text-link" href="#personal-projects">Read the latest build notes</a>
+          <p><time datetime="2026-12-23">December 23, 2026</time><strong>Could I make the same part twice?</strong> I used two nearly identical duct cover designs to see whether I could recover the right printer instructions for each one.</p>
+          <a class="text-link" href="prideworks/">Read the PrideWorks journal</a>
         </aside>
       </header>
 
@@ -245,8 +246,8 @@
           <article class="case-study" id="mane-slice" data-gallery aria-labelledby="mane-slice-title">
             <div>
               <h3 class="case-title" id="mane-slice-title">Mane Slice<br>OctoPrint Interface</h3>
-              <p class="project-status">Independent project · Implemented interface</p>
-              <p class="ms-project-summary">A clearer workspace for monitoring a 3D print, inspecting its layers, and finding the next control.</p>
+              <p class="project-status">Earlier OctoPrint interface · October 2026</p>
+              <p class="ms-project-summary">This dashboard for inspecting and monitoring a 3D print became the starting point for Canopy, the PrideWorks workspace.</p>
               <div class="button-row ms-project-actions">
                 <a class="button button-primary" href="mane-slice/">Read the detailed case study <span aria-hidden="true">↗</span></a>
                 <a class="text-link" href="../demos/mane-slice/">Try the browser simulator</a>
@@ -257,7 +258,7 @@
               <p>I defined the priorities, reviewed the prototype, and directed iterative design with AI-assisted implementation. The result brings job status, heater charts, commanded fan percentage, connection management, and manual controls together.</p>
               <h4>Print inspection on desktop and phone</h4>
               <p>Upgraded 2D and 3D previews add linked layer inspection, close zoom, pan and pinch gestures, cutaways, multiview, and annotated image export. The expanded workspace keeps essential readings and job actions close to the model.</p>
-              <p>The case study includes a genuine earlier 2D capture, completed-interface screenshots with generated demonstration data, the phone layout fix, and the recorded software checks. The simulator has no printer connection. <a class="text-link" href="#phelixslicer">Read the December plan for the wider ManeSlice workspace.</a></p>
+              <p>The case study includes a genuine earlier 2D capture, completed-interface screenshots with generated demonstration data, the phone layout fix, and the recorded software checks. The simulator has no printer connection. <a class="text-link" href="#phelixslicer">See how ManeSlice grew into Canopy.</a></p>
               <p class="tools-line"><strong>Project focus:</strong> Operator experience, visual inspection, responsive layouts, and evidence-led iteration. <strong>Development tools:</strong> React, JavaScript, WebGL, Python, and OctoPrint.</p>
             </div>
             <figure class="ms-project-preview">
@@ -564,15 +565,33 @@
             <p class="section-kicker">04 / Personal Projects</p>
             <h2 class="section-title" id="other-projects-title">What’s on my bench.</h2>
             <p class="section-intro">An ongoing scrapbook of the software, electronics, and workshop tools I’m building around my own equipment and DJ work. These notes follow the progress, the experiments, and the next useful thing to prove.</p>
-            <p class="build-edition">December notebook · Updated <time datetime="2026-12-09">December 9, 2026</time></p>
+            <p class="build-edition">December notebook · Updated <time datetime="2026-12-23">December 23, 2026</time></p>
             <nav class="project-nav build-index" aria-label="Personal project notes">
+              <a class="text-link" href="#prideworks">PrideWorks</a>
+              <a class="text-link" href="#phelixslicer">Canopy</a>
+              <a class="text-link" href="#formbench">Claw</a>
+              <a class="text-link" href="#g-code-studio">Prowl</a>
               <a class="text-link" href="#djphelix-inbox">DJPhelix</a>
-              <a class="text-link" href="#phelixslicer">ManeSlice</a>
-              <a class="text-link" href="#formbench">FormBench</a>
-              <a class="text-link" href="#g-code-studio">G Code Studio</a>
               <a class="text-link" href="#show-control">Show control</a>
             </nav>
           </div>
+
+          <article class="case-study build-note" id="prideworks" aria-labelledby="prideworks-title">
+            <div>
+              <h3 class="case-title" id="prideworks-title">PrideWorks</h3>
+              <p class="project-status">3D printing suite · Clever Cat Company</p>
+              <p class="build-date"><time datetime="2026-12-23">December 23, 2026</time></p>
+            </div>
+            <div class="case-details">
+              <h4>Could I make the same part twice?</h4>
+              <p>I want to pick up a part months after printing it and find the design, settings, and instructions that made it. I’m bringing three tools together in PrideWorks to keep that history intact.</p>
+              <p>I tested two versions of a duct cover in software. I recovered both designs from a backup, opened their separate printer instructions, and found my inspection note on the original. I still need to print a cover and check it against the duct.</p>
+              <div class="build-links">
+                <a class="text-link" href="prideworks/">Read the project journal</a>
+                <a class="text-link" href="prideworks/#next">See what I’ll test next</a>
+              </div>
+            </div>
+          </article>
 
           <article class="case-study build-note" id="djphelix-inbox" aria-labelledby="djphelix-inbox-title">
             <div>
@@ -596,25 +615,21 @@
 
           <article class="case-study build-note" id="phelixslicer" aria-labelledby="grand-master-slice">
             <div>
-              <h3 class="case-title" id="grand-master-slice">ManeSlice</h3>
-              <p class="project-status">In development · Integration planned</p>
-              <p class="build-date"><time datetime="2026-12-09">December 9, 2026</time></p>
-              <p class="ms-project-summary">Formerly Grand Master Slice</p>
+              <h3 class="case-title" id="grand-master-slice">Canopy</h3>
+              <p class="project-status">Project history · Formerly ManeSlice</p>
+              <p class="build-date"><time datetime="2026-12-23">December 23, 2026</time></p>
             </div>
             <div class="case-details">
-              <p>ManeSlice is growing toward one workspace for taking a useful part from a design to a prepared print, then keeping track of the job. My first goal is a dependable workflow for CAD and 3D-printing work on the equipment I already have.</p>
-              <h4>Two workshops, one destination</h4>
+              <p>My original dashboard helped me follow a print. I wanted a way to follow the part through every design change, too. Canopy grew out of that ManeSlice dashboard, originally called Grand Master Slice.</p>
+              <h4>One project, two ways to work</h4>
               <dl class="workshop-notes">
-                <div><dt>Prepare &amp; Slice</dt><dd><a href="#formbench">FormBench</a> is where I’m developing the design, plate preparation, and slicing workflow.</dd></div>
-                <div><dt>Manage &amp; Preview</dt><dd><a href="#g-code-studio">G Code Studio</a> is developing the detailed toolpath inspection that will sit alongside files and job management.</dd></div>
+                <div><dt>Prepare &amp; Slice</dt><dd>In <a href="#formbench">Claw</a>, I edit the part and turn it into printer instructions.</dd></div>
+                <div><dt>Manage &amp; Preview</dt><dd>In <a href="#g-code-studio">Prowl</a>, I inspect those instructions one layer at a time.</dd></div>
               </dl>
-              <p>Both are separate prototypes today. I’ll bring their mature pieces into ManeSlice in stages, preserving the original design, the exact sliced file, and the notes that belong to it.</p>
-              <h4>A local system with room to grow</h4>
-              <p>The planned modules are <strong>Dashboard</strong>, <strong>Server</strong>, <strong>Rendering &amp; Slicing Engine</strong>, and <strong>Edge Worker / Printer</strong>. The software is intended to run on one computer; the boundaries let me develop the pieces in parallel and distribute them later if useful. OctoPrint, printer test simulators, and edge workers belong to that execution side.</p>
-              <p>Recent work has focused on the operator interface and bringing the host, worker, and build sources into a clear baseline. The public interface case study and simulator remain snapshots of the earlier dashboard work.</p>
-              <p class="build-next"><strong>Next:</strong> Produce a build that matches its source, then carry one useful part through preparation, inspection, and an attended print on my current equipment. The combined workshops and physical workflow are still to be qualified.</p>
+              <p>Both tools can run on their own. Canopy keeps the versions together, so I can try a looser fit without overwriting the original.</p>
               <div class="build-links">
-                <a class="text-link" href="mane-slice/">Read the interface case study</a>
+                <a class="text-link" href="prideworks/#tools">How the three tools work together</a>
+                <a class="text-link" href="mane-slice/">Read the earlier interface case study</a>
                 <a class="text-link" href="../demos/mane-slice/">Try the earlier browser simulator</a>
               </div>
             </div>
@@ -622,31 +637,29 @@
 
           <article class="case-study build-note" id="formbench" aria-labelledby="formbench-title">
             <div>
-              <h3 class="case-title" id="formbench-title">FormBench</h3>
-              <p class="project-status">New local prototype · Prepare &amp; Slice</p>
-              <p class="build-date"><time datetime="2026-12-09">December 9, 2026</time></p>
+              <h3 class="case-title" id="formbench-title">Claw</h3>
+              <p class="project-status">Design and slicing · Formerly FormBench</p>
+              <p class="build-date"><time datetime="2026-12-23">December 23, 2026</time></p>
             </div>
             <div class="case-details">
-              <p>This is the hands-on design side of the workshop: work on a part, arrange it on a plate, make a named export, and keep the resulting slice connected to the work that produced it.</p>
-              <h4>Recent progress</h4>
-              <p>The prototype brings local CAD, annotations, plate placement, local slicing, saved jobs, and layer review together. The latest work adds persistent project setup and recovery, so returning to a project can include its layout and linked work.</p>
-              <p class="build-next"><strong>Next:</strong> Complete one useful part and prove that its design, exports, slice, and review notes survive a backup and isolated restore. That recoverable workflow is the foundation for ManeSlice’s Prepare &amp; Slice workshop.</p>
-              <p class="build-caption">Still developing separately while the workflow matures. A successful software slice does not establish the fit or strength of a printed part.</p>
+              <p>In Claw, I can change a dimension, position the part on the printer’s build plate, and slice it. Slicing turns the shape into a list of moves for the printer, layer by layer.</p>
+              <h4>One small change</h4>
+              <p>I widened the opening in the duct cover from 76.80 to 77.00 mm. That gives the duct an extra 0.10 mm of space on each side. I saved and sliced both versions so I can compare them later.</p>
+              <div class="build-links"><a class="text-link" href="prideworks/#fit">Compare the two cover designs</a></div>
             </div>
           </article>
 
           <article class="case-study build-note" id="g-code-studio" aria-labelledby="g-code-studio-title">
             <div>
-              <h3 class="case-title" id="g-code-studio-title">G Code Studio</h3>
-              <p class="project-status">New local prototype · Manage &amp; Preview</p>
-              <p class="build-date"><time datetime="2026-12-09">December 9, 2026</time></p>
+              <h3 class="case-title" id="g-code-studio-title">Prowl</h3>
+              <p class="project-status">Print inspection · Formerly G-Code Studio</p>
+              <p class="build-date"><time datetime="2026-12-23">December 23, 2026</time></p>
             </div>
             <div class="case-details">
-              <p>G-code is the instruction file a printer follows. I’m building a way to look closely at that file before using it: see the path, find the command behind a movement, and return to the layer that needs attention.</p>
-              <h4>Recent progress</h4>
-              <p>The local viewer now includes 3D toolpaths, layer and command navigation, playback, folder browsing, review markers, and expanded views. It inspects files without connecting to a printer.</p>
-              <p class="build-next"><strong>Next:</strong> Check interpretation and large-file responsiveness against files from my own printers, make unsupported commands clear, and bring the qualified viewer into ManeSlice’s Manage &amp; Preview workshop.</p>
-              <p class="build-caption">This is toolpath inspection. Playback is not a physical print test or a verified print-time prediction.</p>
+              <p>A printer follows instructions called G-code. Prowl lets me trace the path the nozzle should take, find the instruction behind a move, and save a note on the exact spot I want to revisit.</p>
+              <h4>When the path is uncertain</h4>
+              <p>If Prowl loses track of the nozzle’s position, it leaves a gap in the preview. I can’t mark that move as verified. In testing, both laptops passed the checks for motion accuracy, file size, and playback in the 2D preview.</p>
+              <div class="build-links"><a class="text-link" href="prideworks/#preview">See how I tested the preview</a></div>
             </div>
           </article>
 

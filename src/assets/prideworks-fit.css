@@ -1,0 +1,18 @@
+#pw-fit-detail {
+      color-scheme:light dark;
+      --sheet:var(--background,light-dark(#fcfbf6,#15212b));
+      --ink:var(--foreground,light-dark(#142b41,#eef3f5));
+      --teal:var(--viz-series-1,light-dark(#047d83,#46d8d5));
+      --gold:var(--viz-series-2,light-dark(#bb660c,#ffbc59));
+      --rule:color-mix(in srgb,var(--ink) 24%,var(--sheet));
+      --soft:color-mix(in srgb,var(--ink) 6%,var(--sheet));
+      color:var(--ink);
+      font-family:inherit;
+      font-variant-numeric:tabular-nums;
+      width:100%;
+    }
+    #pw-fit-detail .pw-pick {display:flex;align-items:center;flex-wrap:wrap;gap:.5em;padding-block:.25em .75em}
+    #pw-fit-detail .pw-drawing {display:block;width:100%;font-family:system-ui,sans-serif;overflow:visible}
+    #pw-fit-detail .pw-drawing text {fill:var(--ink);text-anchor:middle}
+    #pw-fit-detail .pw-drawing .pw-number {font-family:ui-monospace,monospace;font-weight:500}
+    #pw-fit-detail .pw-update {display:flex;flex-wrap:wrap;gap:.15em .35em;justify-content:center;padding-top:.55em}

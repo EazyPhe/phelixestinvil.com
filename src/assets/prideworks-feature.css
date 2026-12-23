@@ -1,0 +1,18 @@
+.hero .hero-prideworks {
+  margin: 1.4rem 0 0;
+  display: grid;
+  align-items: center;
+  grid-template-columns: clamp(8.5rem,13vw,12rem) minmax(0,1fr);
+  gap: 1.25rem;
+  max-width: 46rem;
+  color: #27433c;
+  font-size: 1.04rem;
+  line-height: 1.45;
+}
+.hero-prideworks img {display:block;width:100%;height:auto;border-radius:var(--control-radius)}
+.hero .hero-prideworks .text-link {color:#103d32;font-size:1.12rem;font-weight:710;line-height:1.35;margin-bottom:.22rem}
+.hero-prideworks a {text-underline-offset:.18em}
+@media (max-width: 42rem) {
+  .hero .hero-prideworks {display:block;border-block:1px solid #c3d4ce;padding-block:.9rem}
+  .hero-prideworks .pw-thumbnail {display:none}
+}

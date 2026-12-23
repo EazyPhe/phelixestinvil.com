@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PrideWorks · Could I make the same part twice? | Phelix Estinvil</title>
+    <meta name="description" content="How I brought three 3D printing tools together under PrideWorks and tested the history of two duct covers that differ by just 0.10 mm per side.">
+    <meta name="author" content="Phelix Estinvil">
+    <meta name="theme-color" content="#103D32">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="PrideWorks · Could I make the same part twice?">
+    <meta property="og:description" content="Two versions of one duct cover, a tenth of a millimeter apart. A 3D printing build journal by Phelix Estinvil.">
+    <meta property="og:url" content="https://phelixestinvil.com/projects/prideworks/">
+    <meta property="og:image" content="https://phelixestinvil.com/assets/projects/prideworks/lion.webp">
+    <meta property="og:image:alt" content="The mechanical lion of PrideWorks, a Clever Cat Company project.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://phelixestinvil.com/projects/prideworks/">
+    <link rel="icon" type="image/png" href="../../assets/favicon.png">
+    <link rel="stylesheet" href="../../assets/styles.css?v=20261114-contact-qr">
+    <link rel="stylesheet" href="../../assets/prideworks-fit.css?v=20261223">
+    <link rel="stylesheet" href="../../assets/prideworks.css?v=20261223">
+    <script src="../../assets/prideworks-fit.js?v=20261223" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="../../" aria-label="Phelix Estinvil home">Phelix Estinvil</a>
+        <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" data-menu-button>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h18M3 12h18M3 17.5h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+        </button>
+        <nav class="site-nav" aria-label="Primary navigation" data-navigation>
+          <a href="../../#overview">Overview</a>
+          <a href="../../#experience">Experience</a>
+          <a href="../" aria-current="page">Projects</a>
+          <a href="../#design-marketing">Design &amp; Marketing</a>
+          <a href="../../resume/">Résumé</a>
+          <a href="../../#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="shell pw">
+      <article aria-labelledby="pw-title">
+        <header class="pw-mast">
+          <div>
+            <p class="section-kicker">PrideWorks · Build journal 01</p>
+            <h1 id="pw-title">Could I make the same part twice?</h1>
+            <p class="pw-lede">Give me a duct cover that fits today. Six months from now, I want to make another one without guessing which file I used.</p>
+            <p class="pw-date">By Phelix Estinvil · <time datetime="2026-12-23">December 23, 2026</time></p>
+          </div>
+          <img src="../../assets/projects/prideworks/lion.webp" width="1672" height="941" fetchpriority="high" alt="PrideWorks, Engineered to Lead. A mechanical lion steps out of a green canopy.">
+        </header>
+
+        <nav class="pw-contents" aria-label="In this journal entry">
+          <a href="../#personal-projects">← Personal Projects</a>
+          <a href="#tools">The rebrand</a>
+          <a href="#fit">Compare the covers</a>
+          <a href="#preview">The preview test</a>
+          <a href="#next">What’s next</a>
+        </nav>
+
+        <div class="pw-story">
+          <section class="pw-chapter" aria-labelledby="pw-file">
+            <div class="pw-copy">
+              <p class="section-kicker">Phases 0 and 1 · Recovery</p>
+              <h2 id="pw-file">Two files. Same name. Different instructions.</h2>
+              <p>I started with two older jobs for a stand. Both came from the same arrangement of parts on the printer bed. They had the same filename and the same 92 layers. On paper, I could have mistaken one for a copy of the other.</p>
+              <p>Then I looked at layer 63. In one job, the nozzle was told to lay down 56 strands across open space. In the other, it was 64. That’s called bridging. If I’m trying to figure out why a strand sagged, it matters which version I’m looking at.</p>
+              <p>I used a separate workspace to rebuild the software and test a simple idea. Could a note on one move survive a switch between jobs, a restart and a restore from backup? The note came back on exactly the right move in the first job. Neither the second job nor a third job made from a copy of the first file inherited that note.</p>
+            </div>
+          </section>
+
+          <section class="pw-chapter" id="tools" aria-labelledby="pw-tools">
+            <div class="pw-copy">
+              <p class="section-kicker">From Mane Slice to PrideWorks</p>
+              <h2 id="pw-tools">The dashboard was only one piece.</h2>
+              <p>My <a href="../mane-slice/">original Mane Slice dashboard</a> helped me see what the printer was doing. I also wanted to go back to the drawing, change a dimension and keep track of what happened. That’s why I’m bringing three tools together under the name <strong>PrideWorks</strong>, a Clever Cat Company project. I set the workshop requirements and use AI assistance to build and test the software.</p>
+            </div>
+            <figure class="pw-wide">
+              <img src="../../assets/projects/prideworks/emblems.webp" width="2100" height="895" loading="lazy" alt="The PrideWorks emblems show five leaves for Canopy, three jaws around a workpiece for Claw, and a mechanical eye for Prowl.">
+            </figure>
+            <dl class="pw-tools">
+              <div><dt>Canopy</dt><dd>Built on ManeSlice. I open one project to find its versions, printer files and inspection notes.</dd></div>
+              <div><dt>Claw</dt><dd>Formerly FormBench. I change the shape and slice it into thin layers. The slicer writes the printer’s instructions, called G-code.</dd></div>
+              <div><dt>Prowl</dt><dd>Formerly G-Code Studio. I follow the route of the nozzle, called the toolpath, and mark the exact move I want to revisit.</dd></div>
+            </dl>
+            <div class="pw-copy">
+              <p>Claw and Prowl can also work on their own. If all I need is a look inside a G-code file, I can open it directly in Prowl.</p>
+            </div>
+          </section>
+
+          <section class="pw-chapter" id="fit" aria-labelledby="pw-cover">
+            <div class="pw-copy">
+              <p class="section-kicker">Phase 2 · A duct cover</p>
+              <h2 id="pw-cover">A tenth of a millimeter on each side.</h2>
+              <p>For the next test I picked a simple cover that slips over a duct. In the drawing the duct is 76.20 mm wide. I saved the first cover with a 76.80 mm opening. Then I made a second version called Loose fit and changed just one setting.</p>
+            </div>
+            <figure class="pw-wide">
+              <img src="../../assets/projects/prideworks/duct-cover.webp" width="1860" height="846" loading="lazy" alt="An illustrated duct cover transitions from drafting lines to a teal rim with visible layers.">
+              <figcaption>Concept illustration of the cover. Both versions are still awaiting a physical fit test.</figcaption>
+            </figure>
+            <div class="pw-copy">
+              <p>The second opening is 77.00 mm. With the duct centered, the extra 0.20 mm splits evenly between the two sides. <span class="pw-invitation" hidden>Switch versions below and watch the gap at the right edge.</span></p>
+            </div>
+            <div class="pw-fit" hidden>
+              <div id="pw-fit-detail">
+
+                <div class="pw-pick" role="group" aria-label="Compare cover designs">
+                  <button type="button" class="btn" aria-pressed="true" data-gap="0.30">Original</button>
+                  <button type="button" class="btn" aria-pressed="false" data-gap="0.40">Loose fit</button>
+                </div>
+                <svg class="pw-drawing" role="img" aria-label="Cross section of the cover around a duct, with a magnified view of the gap on the right side"></svg>
+                <div class="pw-update text-small" role="status" aria-live="polite" aria-atomic="true"></div>
+
+              </div>
+            </div>
+            <div class="pw-copy">
+              <p>Original leaves 0.30 mm of room on each side. Loose fit leaves 0.40 mm. I can keep both versions of the design in one project, each with its own history. That’s what I mean by a branch.</p>
+              <p>The backup test gave me a reason to trust that history. I opened the second cover first, then went back to Original. Both sets of printer instructions were still there, and my note on the first layer was right where I’d left it. I didn’t have to slice either cover again.</p>
+            </div>
+          </section>
+
+          <section class="pw-chapter" id="preview" aria-labelledby="pw-motion">
+            <div class="pw-copy">
+              <p class="section-kicker">Phase 3 · Checking the preview</p>
+              <h2 id="pw-motion">When should the screen leave a gap?</h2>
+              <p>Imagine watching a line trace the path of the nozzle. Halfway through, the software loses track of the nozzle’s position. Drawing a straight line to the next known point would look perfectly convincing. It would also be a guess.</p>
+            </div>
+            <figure class="pw-wide">
+              <img src="../../assets/projects/prideworks/nozzle.webp" width="1903" height="826" loading="lazy" alt="A brass printer nozzle meets a teal wall. A fine orange line shows where the nozzle is expected to go next.">
+              <figcaption>The orange line illustrates a planned move. A preview can tell me what the instructions say. I still have to see what the printer does.</figcaption>
+            </figure>
+            <div class="pw-copy">
+              <p>In a test where the horizontal position became uncertain, Prowl left out the move and refused to save a verified observation there. That gap tells me where the evidence stops.</p>
+              <p>I also wanted to know how the 2D preview would feel on two different laptops while another job was being sliced. At the tested limit of 10 MB and 250,000 straight-line commands, all 24 timed opens produced a usable view in under five seconds. All 12 early cancellation checks passed. Those results apply to this preview and these two computers.</p>
+            </div>
+          </section>
+
+          <section class="pw-chapter" id="next" aria-labelledby="pw-next">
+            <div class="pw-copy">
+              <p class="section-kicker">Phases 4 and 5 · Ahead</p>
+              <h2 id="pw-next">The part still has to fit.</h2>
+              <p>Before I connect this workflow to a printer, I want to simulate a failed connection. If the printer accepts a job and the reply gets lost, the software needs to find out what happened before it tries anything else. A missing reply should never start a second print.</p>
+              <p>Then comes a supervised print on my Kobra Plus. I’ll measure the opening, check whether the cover seats flat and see if it stays on the duct. I want to be able to open the project on another computer and work backward from that result to the exact file, settings and drawing.</p>
+              <p><strong>Which cover fits better?</strong> I don’t know yet. That’s the next answer I want to put in this notebook.</p>
+            </div>
+          </section>
+          <footer class="pw-outro">
+            <a class="text-link" href="../mane-slice/">Explore the earlier Mane Slice dashboard</a>
+            <a class="text-link" href="../#personal-projects">More from my workbench</a>
+          </footer>
+        </div>
+      </article>
+    </main>
+
+    <footer class="contact-band" id="contact">
+      <div class="shell contact-inner">
+        <div><h2 class="contact-title">Let’s talk about the work.</h2><p class="contact-copy">Practical problem-solving across mechanical systems, electronics, and operator interfaces.</p></div>
+        <div class="contact-links"><a class="button button-primary" href="mailto:estinvilp3@gmail.com">Email Phelix</a><a class="button" href="../../resume/">Technical Résumé</a><a class="button" href="../">All Projects</a></div>
+      </div>
+      <div class="shell"><p class="footer-note">© 2026 Phelix Estinvil. Cape Cod, Massachusetts.</p></div>
+    </footer>
+    <script src="../../assets/site.js?v=20260917-remodeling1" defer></script>
+  </body>
+</html>
