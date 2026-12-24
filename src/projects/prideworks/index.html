@@ -3,22 +3,22 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>PrideWorks · Could I make the same part twice? | Phelix Estinvil</title>
-    <meta name="description" content="How I brought three 3D printing tools together under PrideWorks and tested the history of two duct covers that differ by just 0.10 mm per side.">
+    <title>BuildersDen · Could I make the same part twice? | Phelix Estinvil</title>
+    <meta name="description" content="How I brought three 3D printing tools together under BuildersDen (formerly PrideWorks), tested two duct cover designs, and began attended machine verification.">
     <meta name="author" content="Phelix Estinvil">
     <meta name="theme-color" content="#103D32">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="PrideWorks · Could I make the same part twice?">
+    <meta property="og:title" content="BuildersDen · Could I make the same part twice?">
     <meta property="og:description" content="Two versions of one duct cover, a tenth of a millimeter apart. A 3D printing build journal by Phelix Estinvil.">
     <meta property="og:url" content="https://phelixestinvil.com/projects/prideworks/">
-    <meta property="og:image" content="https://phelixestinvil.com/assets/projects/prideworks/lion.webp">
-    <meta property="og:image:alt" content="The mechanical lion of PrideWorks, a Clever Cat Company project.">
+    <meta property="og:image" content="https://phelixestinvil.com/assets/projects/prideworks/buildersden-lion.webp">
+    <meta property="og:image:alt" content="The layered metallic lion mane of BuildersDen, a Clever Cat Company project.">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://phelixestinvil.com/projects/prideworks/">
     <link rel="icon" type="image/png" href="../../assets/favicon.png">
     <link rel="stylesheet" href="../../assets/styles.css?v=20261223-portfolio">
     <link rel="stylesheet" href="../../assets/prideworks-fit.css?v=20261223">
-    <link rel="stylesheet" href="../../assets/prideworks.css?v=20261223">
+    <link rel="stylesheet" href="../../assets/prideworks.css?v=20261224">
     <script src="../../assets/prideworks-fit.js?v=20261223" defer></script>
   </head>
   <body>
@@ -44,12 +44,12 @@
       <article aria-labelledby="pw-title">
         <header class="pw-mast">
           <div>
-            <p class="section-kicker">PrideWorks · Build journal 01</p>
+            <p class="section-kicker">BuildersDen · Build journal 01</p>
             <h1 id="pw-title">Could I make the same part twice?</h1>
             <p class="pw-lede">Give me a duct cover that fits today. Six months from now, I want to make another one without guessing which file I used.</p>
-            <p class="pw-date">By Phelix Estinvil · <time datetime="2026-12-23">December 23, 2026</time></p>
+            <p class="pw-date">By Phelix Estinvil · <time datetime="2026-12-23">December 23, 2026</time> · Updated <time datetime="2026-12-24">December 24, 2026</time></p>
           </div>
-          <img src="../../assets/projects/prideworks/lion.webp" width="1672" height="941" fetchpriority="high" alt="PrideWorks, Engineered to Lead. A mechanical lion steps out of a green canopy.">
+          <img class="pw-logo" src="../../assets/projects/prideworks/buildersden-lion.webp" width="1254" height="1254" fetchpriority="high" alt="BuildersDen’s layered metallic lion mane emblem.">
         </header>
 
         <nav class="pw-contents" aria-label="In this journal entry">
@@ -58,6 +58,7 @@
           <a href="#fit">Compare the covers</a>
           <a href="#preview">The preview test</a>
           <a href="#simulation">The simulated print</a>
+          <a href="#commissioning">Machine verification</a>
           <a href="#next">What’s next</a>
         </nav>
 
@@ -74,12 +75,13 @@
 
           <section class="pw-chapter" id="tools" aria-labelledby="pw-tools">
             <div class="pw-copy">
-              <p class="section-kicker">From Mane Slice to PrideWorks</p>
+              <p class="section-kicker">From Mane Slice to BuildersDen</p>
               <h2 id="pw-tools">The dashboard was only one piece.</h2>
-              <p>My <a href="../mane-slice/">original Mane Slice dashboard</a> helped me see what the printer was doing. I also wanted to go back to the drawing, change a dimension and keep track of what happened. That’s why I’m bringing three tools together under the name <strong>PrideWorks</strong>, a Clever Cat Company project. I set the workshop requirements and use AI assistance to build and test the software.</p>
+              <p>My <a href="../mane-slice/">original Mane Slice dashboard</a> helped me see what the printer was doing. I also wanted to go back to the drawing, change a dimension and keep track of what happened. That’s why I’m bringing three tools together under the name <strong>BuildersDen</strong> (formerly PrideWorks), a Clever Cat Company project. I set the workshop requirements and use AI assistance to build and test the software.</p>
             </div>
             <figure class="pw-wide">
-              <img src="../../assets/projects/prideworks/emblems.webp" width="2100" height="895" loading="lazy" alt="The PrideWorks emblems show five leaves for Canopy, three jaws around a workpiece for Claw, and a mechanical eye for Prowl.">
+              <img src="../../assets/projects/prideworks/emblems.webp" width="2100" height="895" loading="lazy" alt="The original application emblems show five leaves for Canopy, three jaws around a workpiece for Claw, and a mechanical eye for Prowl.">
+              <figcaption>Original application emblems from the PrideWorks identity. Canopy, Claw and Prowl retain their names under BuildersDen.</figcaption>
             </figure>
             <dl class="pw-tools">
               <div><dt>Canopy</dt><dd>Built on ManeSlice. I open one project to find its versions, printer files and inspection notes.</dd></div>
@@ -142,16 +144,27 @@
             <div class="pw-copy">
               <p class="section-kicker">Phase 4 · <time datetime="2026-12-23">December 23, 2026</time></p>
               <h2 id="pw-simulation">What if the printer never replies?</h2>
-              <p>I sent a duct cover job to a simulated printer and deliberately dropped its reply. The simulator had already started the job. PrideWorks marked the result as unknown and waited for a fresh status check. When the check came back, it showed the job was running. PrideWorks never sent a second start command.</p>
+              <p>I sent a duct cover job to a simulated printer and deliberately dropped its reply. The simulator had already started the job. BuildersDen marked the result as unknown and waited for a fresh status check. When the check came back, it showed the job was running. BuildersDen never sent a second start command.</p>
               <p>All 35 simulations passed. Five jobs started once, and the other 30 stayed stopped as intended. No commands went to a physical printer.</p>
+            </div>
+          </section>
+
+          <section class="pw-chapter" id="commissioning" aria-labelledby="pw-commissioning">
+            <div class="pw-copy">
+              <p class="section-kicker">Phase 5 · <time datetime="2026-12-24">December 24, 2026</time></p>
+              <h2 id="pw-commissioning">From simulation to the workshop.</h2>
+              <p>The suite now has a new name, BuildersDen, and its own layered metallic lion identity. Canopy keeps design branches and their revision history together; Claw and Prowl still run independently.</p>
+              <p>In this engineering phase, 159 isolated software tests passed. I also checked communication with the actual Anycubic Kobra Plus controller and verified the printer’s displayed firmware, installed nozzle and cold, idle state. The network communication issue was resolved within the tested window.</p>
+              <p>One earlier stop request did not produce evidence that the printer actually halted. I kept the safety inhibit active. The next step is to validate a report-only tool and compare the firmware and active machine settings with the selected profile while I’m beside the printer.</p>
+              <p><strong>Current status:</strong> Software validation and physical preflight are documented. The live settings report, stop qualification and first BuildersDen print remain pending. This is not a hardware qualification or a production release.</p>
             </div>
           </section>
 
           <section class="pw-chapter" id="next" aria-labelledby="pw-next">
             <div class="pw-copy">
-              <p class="section-kicker">Phase 5 · Ahead</p>
+              <p class="section-kicker">Phase 5 · Next milestone</p>
               <h2 id="pw-next">The part still has to fit.</h2>
-              <p>Once I’ve checked the printer setup, I’ll run a supervised print on my Kobra Plus. I’ll measure the opening, check whether the cover seats flat and see if it stays on the duct. I want to be able to open the project on another computer and work backward from that result to the exact file, settings and drawing.</p>
+              <p>Once machine verification and the safety checks are complete, I’ll run a supervised qualification print on my Kobra Plus. I’ll measure the opening, check whether the cover seats flat and see if it stays on the duct. I want to be able to open the project on another computer and work backward from that result to the exact file, settings and drawing.</p>
               <p><strong>Which cover fits better?</strong> I don’t know yet. That’s the next answer I want to put in this notebook.</p>
             </div>
           </section>

@@ -45,7 +45,7 @@ one project entry; do not infer a shared chronology from their album order.
 
 Website derivatives belong in `src/assets/projects/remodeling/<project>/`.
 Floating Bed Builds remains the featured project before the grouped project
-sections. The PrideWorks journal leads the navigation, followed by Floating Bed Builds.
+sections. The BuildersDen journal leads the navigation, followed by Floating Bed Builds.
 The entry includes the reviewed 1 minute 41 second
 construction video and its poster. This edit is intentionally silent, with
 interview footage and all original audio removed. Its native player preserves
@@ -119,7 +119,7 @@ The Projects page links to `/projects/mane-slice/`, a detailed case study of the
 OctoPrint dashboard and preview work. It records operator priorities, owner-led
 design and review, Codex-assisted implementation, the phone viewport correction,
 and dated software validation. It remains a snapshot of that earlier interface.
-The dashboard led to Canopy, the project workspace in PrideWorks. Retain the
+The dashboard led to Canopy, the project workspace in BuildersDen (formerly PrideWorks). Retain the
 original Mane Slice name for the historical interface, captures, and simulator.
 Existing `#phelixslicer` and `#grand-master-slice` links lead to the Canopy note.
 
@@ -171,19 +171,19 @@ and the featured Floating Bed Builds photographs/video. Existing `#other-project
 `#phelixslicer`, `#grand-master-slice`, and `#smart-light-retrofit` anchors still work.
 Notebook styles are scoped in `src/assets/project-notes.css`.
 
-### PrideWorks journal
+### BuildersDen journal
 
 [Could I make the same part twice?](https://phelixestinvil.com/projects/prideworks/)
-is the December 23, 2026 entry in the build journal. Its source is
+is the December 23, 2026 entry in the build journal, updated December 24. Its source is
 `src/projects/prideworks/index.html`. Keep the homepage, the Projects update,
 the notebook, and the earlier OctoPrint case linked to the journal. Preserve
-`#tools`, `#fit`, `#preview`, and `#next` when adding dated updates.
+`#tools`, `#fit`, `#preview`, `#simulation`, `#commissioning`, and `#next` when adding dated updates.
 
-PrideWorks is the 3D printing suite by Clever Cat Company. Canopy (formerly
+BuildersDen (formerly PrideWorks) is the 3D printing suite by Clever Cat Company. Canopy (formerly
 ManeSlice) manages the project history. Claw (FormBench) handles design and
 slicing. Prowl (G-Code Studio) inspects the printer instructions. The duct cover
 trial recovered both designs and their separate instructions from backup.
-The 2D preview passed its software checks. The physical fit trial is pending.
+The 2D preview passed its software checks. The December 24 update records 159 passing isolated tests, completed physical preflight, and the unresolved report-only reader and stop qualification. The physical fit trial is pending. The approved standalone layered lion is the current brand asset; the original emblem panel remains historical. Preserve the legacy /projects/prideworks/ route and anchor compatibility.
 Keep illustrations clearly identified and add measured outcomes only after
 the corresponding print and fit tests.
 

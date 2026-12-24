@@ -1,4 +1,4 @@
-/* PrideWorks project journal. Shared portfolio navigation and footer stay intact. */
+/* BuildersDen project journal. Shared portfolio navigation and footer stay intact. */
 .pw {
   --forest: #103d32;
   --brass: #d3ae68;
@@ -27,6 +27,7 @@
   gap:clamp(2rem,4.2vw,5rem);align-items:center;
   padding-block:clamp(2.2rem,5vw,5rem) clamp(2rem,4vw,4rem);
 }
+.pw .pw-mast img.pw-logo { aspect-ratio: 16 / 9; object-fit: contain; background: #101719; padding: clamp(.75rem, 2vw, 1.5rem); max-height: 24rem; }
 .pw .pw-lede {font-size:clamp(1.12rem,1.5vw,1.38rem);line-height:1.5;max-width:36em;margin:1.4rem 0}
 .pw .pw-date {color:#4c5b61;font-size:.95rem;margin:0}
 .pw .pw-contents {display:flex;flex-wrap:wrap;align-items:center;gap:.15rem 1.7rem;border-block:1px solid var(--line);padding:.55rem 0}
